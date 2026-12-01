@@ -60,6 +60,34 @@ const translations = {
     game_fraction: 'Fraction Frenzy', game_fraction_desc: 'Race through fraction questions before the clock runs out.',
     game_speed: 'Speed Sprint', game_speed_desc: 'Solve distance, time, and speed questions against the clock.',
     game_volume: 'Volume Builder', game_volume_desc: 'Explore shapes and calculate volume in five challenges.',
+    game_tetris: 'Math Tetris', game_tetris_desc: 'Stack falling blocks and solve equations to clear rows.',
+    game_balloon: 'Balloon Pop Math', game_balloon_desc: 'Pop the rising balloon that carries the right answer.',
+    game_duck: 'Math Duck Hunt', game_duck_desc: 'Tap the moving duck with the right answer.',
+    game_tennis: 'Table Tennis Math', game_tennis_desc: 'Return the ball by tapping the answer on your side of the table.',
+    game_fish: 'Fish Math', game_fish_desc: 'Find and tap the swimming fish that carries the right answer.',
+    tetris_eyebrow: 'MATH ARCADE', tetris_board_aria: 'Tetris playfield', tetris_answer_aria: 'Your math answer', tetris_controls: 'Game controls',
+    tetris_score: 'Score', tetris_lines: 'Lines', tetris_level: 'Level', tetris_best: 'Best',
+    tetris_math_challenge: 'Solve to clear a row', tetris_check: 'Check', tetris_hint_button: 'Hint',
+    tetris_pause: 'Pause', tetris_resume: 'Resume', tetris_restart: 'Restart', tetris_paused: 'Paused',
+    tetris_game_over: 'Game over!', tetris_over_message: 'Your blocks reached the top. Try again!',
+    tetris_correct: 'Correct! Math blast cleared a row (+40 points).', tetris_correct_no_row: 'Correct! +40 points. Keep building for a row blast.', tetris_incorrect: 'Not quite — try again!', tetris_enter_answer: 'Enter an answer first.',
+    math_hint_add: 'Start with {a} and count on {b}.', math_hint_sub: 'Find the difference between {a} and {b}.',
+    math_hint_mul: 'Think of {a} groups of {b}.', math_hint_div: 'How many groups of {b} fit into {a}?',
+    tetris_instructions: 'Move and rotate falling blocks. Solve each equation to blast away the lowest row.',
+    tetris_key_help: 'Arrow keys move · ↑ rotates · Space drops · P pauses',
+    tetris_rotate: 'Rotate block', tetris_left: 'Move left', tetris_down: 'Move down', tetris_right: 'Move right', tetris_drop: 'Drop block',
+    arcade_eyebrow: 'MATH ARCADE', arcade_score: 'Score', arcade_time: 'Time', arcade_best: 'Best',
+    arcade_question_aria: 'Math question', arcade_choices_aria: 'Choose an answer', arcade_canvas_balloon: 'Tap the balloon with the correct answer.',
+    arcade_canvas_duck: 'Tap the duck carrying the correct answer.', arcade_instruction_balloon: 'Work out the equation, then pop the matching balloon as it floats by.',
+    arcade_instruction_duck: 'Work out the equation, then tap the duck carrying that answer.',
+    arcade_canvas_tennis: 'Tap the table-tennis ball showing the correct answer.',
+    arcade_canvas_fish: 'Tap the swimming fish showing the correct answer.',
+    arcade_instruction_tennis: 'Solve the equation, then return the ball by tapping the matching answer on the table.',
+    arcade_instruction_fish: 'Solve the equation, then tap the fish carrying that answer.',
+    arcade_solve_label: 'Find the answer', arcade_correct: 'Correct! +10 points!', arcade_wrong: 'Not that one — try another target.',
+    arcade_hint: 'Hint', arcade_pause: 'Pause', arcade_resume: 'Resume', arcade_restart: 'Restart',
+    arcade_paused: 'Paused', arcade_game_over: 'Time is up!', arcade_final_score: 'You scored {score} points. Play again?',
+    arcade_controls_help: 'Tap a target or choose an answer below. Press 1–4 to answer, P to pause.',
     play_now: 'Play now', best_score: 'BEST',
     solved: 'solved', points: 'points', accuracy: 'Accuracy', title_explorer: 'Math explorer', title_champion: 'Champion',
     level_1: 'Getting started', level_2: 'Finding my flow', level_3: 'Ready for a challenge', level_4: 'Math whiz',
@@ -129,6 +157,34 @@ const translations = {
     game_fraction: 'Bråkjakten', game_fraction_desc: 'Lös bråktal innan tiden tar slut.',
     game_speed: 'Hastighetsjakten', game_speed_desc: 'Träna på sträcka, tid och hastighet mot klockan.',
     game_volume: 'Volymbyggaren', game_volume_desc: 'Utforska former och räkna ut deras volym i fem utmaningar.',
+    game_tetris: 'Matte-Tetris', game_tetris_desc: 'Stapla fallande block och lös tal för att rensa rader.',
+    game_balloon: 'Ballongmatte', game_balloon_desc: 'Smäll ballongen med rätt svar när den stiger.',
+    game_duck: 'Mattejakt på ankor', game_duck_desc: 'Tryck på den rörliga ankan med rätt svar.',
+    game_tennis: 'Mattetennis', game_tennis_desc: 'Returnera bollen genom att trycka på rätt svar på bordet.',
+    game_fish: 'Fiskmatte', game_fish_desc: 'Hitta och tryck på fisken som visar rätt svar.',
+    tetris_eyebrow: 'MATTEARKAD', tetris_board_aria: 'Tetris-spelplan', tetris_answer_aria: 'Ditt mattesvar', tetris_controls: 'Spelkontroller',
+    tetris_score: 'Poäng', tetris_lines: 'Rader', tetris_level: 'Nivå', tetris_best: 'Bästa',
+    tetris_math_challenge: 'Lös talet och rensa en rad', tetris_check: 'Kontrollera', tetris_hint_button: 'Ledtråd',
+    tetris_pause: 'Pausa', tetris_resume: 'Fortsätt', tetris_restart: 'Börja om', tetris_paused: 'Pausat',
+    tetris_game_over: 'Spelet är slut!', tetris_over_message: 'Blocken nådde toppen. Försök igen!',
+    tetris_correct: 'Rätt! Mattesmällen rensade en rad (+40 poäng).', tetris_correct_no_row: 'Rätt! +40 poäng. Fortsätt bygga för att spränga en rad.', tetris_incorrect: 'Inte riktigt — försök igen!', tetris_enter_answer: 'Skriv ett svar först.',
+    math_hint_add: 'Börja på {a} och räkna vidare {b}.', math_hint_sub: 'Räkna ut skillnaden mellan {a} och {b}.',
+    math_hint_mul: 'Tänk dig {a} grupper med {b} i varje.', math_hint_div: 'Hur många grupper med {b} ryms i {a}?',
+    tetris_instructions: 'Flytta och rotera fallande block. Lös varje tal för att spränga bort den nedersta raden.',
+    tetris_key_help: 'Piltangenter flyttar · ↑ roterar · Mellanslag släpper · P pausar',
+    tetris_rotate: 'Rotera block', tetris_left: 'Flytta vänster', tetris_down: 'Flytta nedåt', tetris_right: 'Flytta höger', tetris_drop: 'Släpp block',
+    arcade_eyebrow: 'MATTEARKAD', arcade_score: 'Poäng', arcade_time: 'Tid', arcade_best: 'Bästa',
+    arcade_question_aria: 'Mattefråga', arcade_choices_aria: 'Välj ett svar', arcade_canvas_balloon: 'Tryck på ballongen med rätt svar.',
+    arcade_canvas_duck: 'Tryck på ankan med rätt svar.', arcade_instruction_balloon: 'Räkna ut talet och smäll sedan ballongen med svaret när den flyter förbi.',
+    arcade_instruction_duck: 'Räkna ut talet och tryck sedan på ankan med svaret.',
+    arcade_canvas_tennis: 'Tryck på bordtennisbollen med rätt svar.',
+    arcade_canvas_fish: 'Tryck på den simmande fisken med rätt svar.',
+    arcade_instruction_tennis: 'Lös talet och returnera bollen genom att trycka på rätt svar på bordet.',
+    arcade_instruction_fish: 'Lös talet och tryck sedan på fisken som visar svaret.',
+    arcade_solve_label: 'Hitta svaret', arcade_correct: 'Rätt! +10 poäng!', arcade_wrong: 'Inte den — prova ett annat mål.',
+    arcade_hint: 'Ledtråd', arcade_pause: 'Pausa', arcade_resume: 'Fortsätt', arcade_restart: 'Börja om',
+    arcade_paused: 'Pausat', arcade_game_over: 'Tiden är ute!', arcade_final_score: 'Du fick {score} poäng. Spela igen?',
+    arcade_controls_help: 'Tryck på ett mål eller välj ett svar nedan. Tryck 1–4 för att svara, P för paus.',
     play_now: 'Spela nu', best_score: 'REKORD',
     solved: 'lösta', points: 'poäng', accuracy: 'Träffsäkerhet', title_explorer: 'Matteutforskare', title_champion: 'Mästare',
     level_1: 'Kom igång', level_2: 'Hitta flytet', level_3: 'Redo för utmaningar', level_4: 'Matteproffs',
@@ -198,6 +254,34 @@ const translations = {
     game_fraction: 'سباق الكسور', game_fraction_desc: 'حل مسائل الكسور قبل انتهاء الوقت.',
     game_speed: 'سباق السرعة', game_speed_desc: 'حل مسائل المسافة والزمن والسرعة قبل انتهاء الوقت.',
     game_volume: 'باني الحجم', game_volume_desc: 'استكشف الأشكال واحسب أحجامها في خمسة تحديات.',
+    game_tetris: 'تتريس الرياضيات', game_tetris_desc: 'رتّب القطع الساقطة وحل المسائل لمسح الصفوف.',
+    game_balloon: 'بالونات الرياضيات', game_balloon_desc: 'فرقع البالون الصاعد الذي يحمل الإجابة الصحيحة.',
+    game_duck: 'صيد البط الرياضي', game_duck_desc: 'اضغط على البطة المتحركة التي تحمل الإجابة الصحيحة.',
+    game_tennis: 'تنس الطاولة الرياضي', game_tennis_desc: 'أعد الكرة بالضغط على الإجابة الصحيحة على الطاولة.',
+    game_fish: 'أسماك الرياضيات', game_fish_desc: 'ابحث عن السمكة التي تحمل الإجابة الصحيحة واضغط عليها.',
+    tetris_eyebrow: 'ألعاب الرياضيات', tetris_board_aria: 'لوحة لعبة تتريس', tetris_answer_aria: 'إجابتك الرياضية', tetris_controls: 'عناصر التحكم باللعبة',
+    tetris_score: 'النقاط', tetris_lines: 'الصفوف', tetris_level: 'المستوى', tetris_best: 'الأفضل',
+    tetris_math_challenge: 'حل المسألة لمسح صف', tetris_check: 'تحقق', tetris_hint_button: 'تلميح',
+    tetris_pause: 'إيقاف مؤقت', tetris_resume: 'متابعة', tetris_restart: 'إعادة اللعب', tetris_paused: 'متوقفة مؤقتاً',
+    tetris_game_over: 'انتهت اللعبة!', tetris_over_message: 'وصلت القطع إلى الأعلى. حاول مجدداً!',
+    tetris_correct: 'إجابة صحيحة! مسح الانفجار الرياضي صفاً (+40 نقطة).', tetris_correct_no_row: 'إجابة صحيحة! +40 نقطة. واصل البناء لتفجير صف.', tetris_incorrect: 'ليست صحيحة تماماً — حاول مجدداً!', tetris_enter_answer: 'أدخل إجابة أولاً.',
+    math_hint_add: 'ابدأ من {a} ثم عُدّ للأمام بمقدار {b}.', math_hint_sub: 'أوجد الفرق بين {a} و{b}.',
+    math_hint_mul: 'فكر فيها كمجموعات عددها {a} وفي كل مجموعة {b}.', math_hint_div: 'كم مجموعة من {b} تدخل في {a}؟',
+    tetris_instructions: 'حرّك القطع الساقطة وأدرها. حل كل مسألة لتفجير الصف السفلي.',
+    tetris_key_help: 'الأسهم للتحريك · ↑ للتدوير · المسافة للإسقاط · P للإيقاف',
+    tetris_rotate: 'تدوير القطعة', tetris_left: 'تحريك لليسار', tetris_down: 'تحريك للأسفل', tetris_right: 'تحريك لليمين', tetris_drop: 'إسقاط القطعة',
+    arcade_eyebrow: 'ألعاب الرياضيات', arcade_score: 'النقاط', arcade_time: 'الوقت', arcade_best: 'الأفضل',
+    arcade_question_aria: 'مسألة رياضية', arcade_choices_aria: 'اختر إجابة', arcade_canvas_balloon: 'اضغط على البالون الذي يحمل الإجابة الصحيحة.',
+    arcade_canvas_duck: 'اضغط على البطة التي تحمل الإجابة الصحيحة.', arcade_instruction_balloon: 'حل المسألة ثم فرقع البالون الذي يحمل الإجابة عندما يمر.',
+    arcade_instruction_duck: 'حل المسألة ثم اضغط على البطة التي تحمل الإجابة.',
+    arcade_canvas_tennis: 'اضغط على كرة تنس الطاولة التي تعرض الإجابة الصحيحة.',
+    arcade_canvas_fish: 'اضغط على السمكة السابحة التي تعرض الإجابة الصحيحة.',
+    arcade_instruction_tennis: 'حل المسألة ثم أعد الكرة بالضغط على الإجابة المطابقة على الطاولة.',
+    arcade_instruction_fish: 'حل المسألة ثم اضغط على السمكة التي تحمل الإجابة.',
+    arcade_solve_label: 'أوجد الإجابة', arcade_correct: 'إجابة صحيحة! +10 نقاط!', arcade_wrong: 'ليست هذه — جرّب هدفاً آخر.',
+    arcade_hint: 'تلميح', arcade_pause: 'إيقاف مؤقت', arcade_resume: 'متابعة', arcade_restart: 'إعادة اللعب',
+    arcade_paused: 'متوقفة مؤقتاً', arcade_game_over: 'انتهى الوقت!', arcade_final_score: 'حصلت على {score} نقطة. هل تلعب مجدداً؟',
+    arcade_controls_help: 'اضغط على هدف أو اختر إجابة أدناه. اضغط 1–4 للإجابة وP للإيقاف.',
     play_now: 'العب الآن', best_score: 'الأفضل',
     solved: 'مسائل محلولة', points: 'نقطة', accuracy: 'الدقة', title_explorer: 'مستكشف الرياضيات', title_champion: 'بطل',
     level_1: 'البداية', level_2: 'اكتشف أسلوبك', level_3: 'مستعد للتحدي', level_4: 'عبقري رياضيات',
@@ -232,6 +316,27 @@ let activeSkill = 'addition';
 let quiz = null;
 let quizTimer = null;
 let toastTimer;
+let tetris = null;
+let tetrisTimer = null;
+let arcade = null;
+let arcadeFrame = 0;
+let arcadePreviousTime = 0;
+
+const TETRIS_COLUMNS = 10;
+const TETRIS_ROWS = 20;
+const TETRIS_CELL = 25;
+const TETRIS_SHAPES = [
+  { color: '#47c7d4', cells: [[1, 1, 1, 1]] },
+  { color: '#f0b848', cells: [[1, 1], [1, 1]] },
+  { color: '#9a7af5', cells: [[0, 1, 0], [1, 1, 1]] },
+  { color: '#55bd8b', cells: [[0, 1, 1], [1, 1, 0]] },
+  { color: '#ec7187', cells: [[1, 1, 0], [0, 1, 1]] },
+  { color: '#568de0', cells: [[1, 0, 0], [1, 1, 1]] },
+  { color: '#e88950', cells: [[0, 0, 1], [1, 1, 1]] }
+];
+const ARCADE_WIDTH = 640;
+const ARCADE_HEIGHT = 400;
+const ARCADE_COLORS = ['#e86d89', '#397fd1', '#e4a433', '#45a87c'];
 
 function loadState() {
   try {
@@ -318,6 +423,12 @@ function translatePage() {
     if (value.includes('<br>')) el.innerHTML = value;
     else el.textContent = value;
   });
+  updateTetrisLabels();
+  if (tetris) updateTetrisUi();
+  if (arcade) {
+    updateArcadeLabels();
+    updateArcadeUi();
+  }
   document.getElementById('language-select').value = state.language;
   document.getElementById('settings-language').value = state.language;
   const activeNav = document.querySelector('.nav-link.active');
@@ -338,6 +449,10 @@ function setTheme(theme) {
   document.body.classList.toggle('dark', theme === 'dark');
   document.getElementById('theme-toggle').textContent = theme === 'dark' ? '☼' : '☾';
   document.querySelectorAll('[data-theme-option]').forEach((button) => button.classList.toggle('selected', button.dataset.themeOption === theme));
+  if (arcade) {
+    arcade.surface = getComputedStyle(document.body).getPropertyValue('--surface-soft').trim();
+    renderArcadeScene();
+  }
   saveState();
 }
 
@@ -394,13 +509,675 @@ function renderGames() {
     { id: 'story', icon: '◈', tint: '#e4f7ef', color: '#2ca982', title: 'game_story', desc: 'game_story_desc' },
     { id: 'fraction', icon: '½', tint: '#f0edff', color: '#7658e8', title: 'game_fraction', desc: 'game_fraction_desc' },
     { id: 'speed', icon: '🚴', tint: '#eaf2ff', color: '#5c91d4', title: 'game_speed', desc: 'game_speed_desc' },
-    { id: 'volume', icon: '⬡', tint: '#fff1e5', color: '#d88747', title: 'game_volume', desc: 'game_volume_desc' }
+    { id: 'volume', icon: '⬡', tint: '#fff1e5', color: '#d88747', title: 'game_volume', desc: 'game_volume_desc' },
+    { id: 'tetris', icon: '▦', tint: '#e9f8f7', color: '#269e9a', title: 'game_tetris', desc: 'game_tetris_desc' },
+    { id: 'balloon', icon: '🎈', tint: '#fff0f2', color: '#e76683', title: 'game_balloon', desc: 'game_balloon_desc' },
+    { id: 'duck', icon: '🦆', tint: '#fff4dc', color: '#d29135', title: 'game_duck', desc: 'game_duck_desc' },
+    { id: 'tennis', icon: '🏓', tint: '#e8f5ec', color: '#32966b', title: 'game_tennis', desc: 'game_tennis_desc' },
+    { id: 'fish', icon: '🐠', tint: '#e5f5ff', color: '#328bc4', title: 'game_fish', desc: 'game_fish_desc' }
   ];
   document.getElementById('games-grid').innerHTML = games.map((game, index) => `<article class="game-card" style="--game-delay:${index * 55}ms">
     <span class="game-best">${t('best_score')} · ${state.gameBest[game.id] || 0}</span>
     <span class="game-art" style="color:${game.color};background:${game.tint}">${game.icon}</span>
     <h3>${t(game.title)}</h3><p>${t(game.desc)}</p>
     <button class="button button-primary" data-game="${game.id}">${t('play_now')} <span>→</span></button></article>`).join('');
+}
+
+function updateTetrisLabels() {
+  document.querySelectorAll('[data-i18n-aria-label]').forEach((element) => {
+    element.setAttribute('aria-label', t(element.dataset.i18nAriaLabel));
+  });
+}
+
+function makeMathQuestion(levelBonus = 0) {
+  const difficulty = Math.min(4, state.level + levelBonus);
+  const randomInt = (min, max) => Math.floor(Math.random() * (max - min + 1)) + min;
+  const operation = randomInt(0, 3);
+  let a;
+  let b;
+  let answer;
+  let symbol;
+  if (operation === 0) {
+    a = randomInt(3, difficulty * 8 + 4);
+    b = randomInt(2, difficulty * 6 + 4);
+    answer = a + b;
+    symbol = '+';
+  } else if (operation === 1) {
+    a = randomInt(6, difficulty * 12 + 10);
+    b = randomInt(2, a);
+    answer = a - b;
+    symbol = '−';
+  } else if (operation === 2) {
+    a = randomInt(2, difficulty + 4);
+    b = randomInt(2, difficulty + 5);
+    answer = a * b;
+    symbol = '×';
+  } else {
+    b = randomInt(2, difficulty + 4);
+    answer = randomInt(2, difficulty + 5);
+    a = b * answer;
+    symbol = '÷';
+  }
+  return { a, b, answer, symbol, operation };
+}
+
+function makeTetrisQuestion() {
+  return makeMathQuestion(Math.floor((tetris?.lines || 0) / 8));
+}
+
+function updateTetrisQuestion() {
+  tetris.question = makeTetrisQuestion();
+  document.getElementById('tetris-question').textContent = `${tetris.question.a} ${tetris.question.symbol} ${tetris.question.b} = ?`;
+  document.getElementById('tetris-hint').setAttribute('aria-expanded', 'false');
+}
+
+function startTetrisGame() {
+  clearInterval(tetrisTimer);
+  tetris = {
+    board: Array.from({ length: TETRIS_ROWS }, () => Array(TETRIS_COLUMNS).fill('')),
+    score: 0, lines: 0, level: 1, piece: null, question: null, paused: false, over: false
+  };
+  document.getElementById('tetris-feedback').textContent = '';
+  document.getElementById('tetris-answer').value = '';
+  document.getElementById('tetris-hint').setAttribute('aria-expanded', 'false');
+  spawnTetrisPiece();
+  updateTetrisQuestion();
+  updateTetrisUi();
+  renderTetrisBoard();
+  if (!tetris.over) setTetrisSpeed();
+}
+
+function setTetrisSpeed() {
+  clearInterval(tetrisTimer);
+  tetrisTimer = setInterval(tetrisTick, Math.max(130, 650 - (tetris.level - 1) * 90));
+}
+
+function tetrisCollides(cells, offsetX, offsetY) {
+  return cells.some((row, y) => row.some((filled, x) => {
+    if (!filled) return false;
+    const boardX = offsetX + x;
+    const boardY = offsetY + y;
+    return boardX < 0 || boardX >= TETRIS_COLUMNS || boardY >= TETRIS_ROWS ||
+      (boardY >= 0 && tetris.board[boardY][boardX]);
+  }));
+}
+
+function spawnTetrisPiece() {
+  const shape = TETRIS_SHAPES[Math.floor(Math.random() * TETRIS_SHAPES.length)];
+  tetris.piece = {
+    cells: shape.cells.map((row) => row.slice()),
+    color: shape.color,
+    x: Math.floor((TETRIS_COLUMNS - shape.cells[0].length) / 2),
+    y: 0
+  };
+  if (tetrisCollides(tetris.piece.cells, tetris.piece.x, tetris.piece.y)) {
+    tetris.over = true;
+    clearInterval(tetrisTimer);
+    updateTetrisUi();
+  }
+}
+
+function tetrisTick() {
+  if (!tetris || tetris.paused || tetris.over) return;
+  if (tetrisCollides(tetris.piece.cells, tetris.piece.x, tetris.piece.y + 1)) lockTetrisPiece();
+  else tetris.piece.y++;
+  renderTetrisBoard();
+}
+
+function lockTetrisPiece() {
+  tetris.piece.cells.forEach((row, y) => row.forEach((filled, x) => {
+    const boardY = tetris.piece.y + y;
+    if (filled && boardY >= 0) tetris.board[boardY][tetris.piece.x + x] = tetris.piece.color;
+  }));
+  let cleared = 0;
+  for (let y = TETRIS_ROWS - 1; y >= 0; y--) {
+    if (tetris.board[y].every(Boolean)) {
+      tetris.board.splice(y, 1);
+      tetris.board.unshift(Array(TETRIS_COLUMNS).fill(''));
+      cleared++;
+    }
+  }
+  if (cleared) {
+    tetris.lines += cleared;
+    tetris.score += cleared * 100 * tetris.level;
+    const nextLevel = Math.floor(tetris.lines / 5) + 1;
+    if (nextLevel !== tetris.level) {
+      tetris.level = nextLevel;
+      setTetrisSpeed();
+    }
+    saveTetrisBest();
+  }
+  spawnTetrisPiece();
+  updateTetrisUi();
+  renderTetrisBoard();
+}
+
+function moveTetrisPiece(dx, dy) {
+  if (!tetris || tetris.paused || tetris.over) return;
+  if (!tetrisCollides(tetris.piece.cells, tetris.piece.x + dx, tetris.piece.y + dy)) {
+    tetris.piece.x += dx;
+    tetris.piece.y += dy;
+    renderTetrisBoard();
+  } else if (dy > 0) {
+    lockTetrisPiece();
+  }
+}
+
+function rotateTetrisPiece() {
+  if (!tetris || tetris.paused || tetris.over) return;
+  const rotated = tetris.piece.cells[0].map((_, x) =>
+    tetris.piece.cells.map((row) => row[x]).reverse()
+  );
+  for (const shift of [0, -1, 1, -2, 2]) {
+    if (!tetrisCollides(rotated, tetris.piece.x + shift, tetris.piece.y)) {
+      tetris.piece.cells = rotated;
+      tetris.piece.x += shift;
+      renderTetrisBoard();
+      return;
+    }
+  }
+}
+
+function dropTetrisPiece() {
+  if (!tetris || tetris.paused || tetris.over) return;
+  while (!tetrisCollides(tetris.piece.cells, tetris.piece.x, tetris.piece.y + 1)) {
+    tetris.piece.y++;
+  }
+  lockTetrisPiece();
+}
+
+function saveTetrisBest() {
+  state.gameBest.tetris = Math.max(state.gameBest.tetris || 0, tetris.score);
+  saveState();
+  document.getElementById('tetris-best').textContent = state.gameBest.tetris;
+  renderGames();
+}
+
+function updateTetrisUi() {
+  if (!tetris) return;
+  document.getElementById('tetris-score').textContent = tetris.score;
+  document.getElementById('tetris-lines').textContent = tetris.lines;
+  document.getElementById('tetris-level').textContent = tetris.level;
+  document.getElementById('tetris-best').textContent = state.gameBest.tetris || 0;
+  document.getElementById('tetris-pause').textContent = t(tetris.paused ? 'tetris_resume' : 'tetris_pause');
+  document.getElementById('tetris-pause').disabled = tetris.over;
+  const overlay = document.getElementById('tetris-overlay');
+  overlay.hidden = !tetris.paused && !tetris.over;
+  document.getElementById('tetris-overlay-title').textContent = t(tetris.over ? 'tetris_game_over' : 'tetris_paused');
+  document.getElementById('tetris-overlay-message').textContent = t(tetris.over ? 'tetris_over_message' : '');
+}
+
+function renderTetrisBoard() {
+  const canvas = document.getElementById('tetris-board');
+  const context = canvas.getContext('2d');
+  if (!context) {
+    console.error('Could not render Math Tetris: canvas is unavailable.');
+    return;
+  }
+  const surface = getComputedStyle(document.body).getPropertyValue('--surface-soft').trim() || '#fbfbfe';
+  const line = getComputedStyle(document.body).getPropertyValue('--line').trim() || '#ececf3';
+  context.fillStyle = surface;
+  context.fillRect(0, 0, canvas.width, canvas.height);
+  context.strokeStyle = line;
+  context.lineWidth = 1;
+  for (let y = 0; y <= TETRIS_ROWS; y++) {
+    context.beginPath();
+    context.moveTo(0, y * TETRIS_CELL + .5);
+    context.lineTo(canvas.width, y * TETRIS_CELL + .5);
+    context.stroke();
+  }
+  for (let x = 0; x <= TETRIS_COLUMNS; x++) {
+    context.beginPath();
+    context.moveTo(x * TETRIS_CELL + .5, 0);
+    context.lineTo(x * TETRIS_CELL + .5, canvas.height);
+    context.stroke();
+  }
+  const drawCell = (x, y, color) => {
+    context.fillStyle = color;
+    context.fillRect(x * TETRIS_CELL + 1, y * TETRIS_CELL + 1, TETRIS_CELL - 2, TETRIS_CELL - 2);
+    context.fillStyle = 'rgba(255,255,255,.2)';
+    context.fillRect(x * TETRIS_CELL + 3, y * TETRIS_CELL + 3, TETRIS_CELL - 6, 3);
+  };
+  tetris.board.forEach((row, y) => row.forEach((color, x) => {
+    if (color) drawCell(x, y, color);
+  }));
+  if (!tetris.over && tetris.piece) {
+    tetris.piece.cells.forEach((row, y) => row.forEach((filled, x) => {
+      if (filled) drawCell(tetris.piece.x + x, tetris.piece.y + y, tetris.piece.color);
+    }));
+  }
+}
+
+function checkTetrisAnswer() {
+  if (!tetris || tetris.over) return;
+  const input = document.getElementById('tetris-answer');
+  const feedback = document.getElementById('tetris-feedback');
+  document.getElementById('tetris-hint').setAttribute('aria-expanded', 'false');
+  if (!input.value.trim()) {
+    feedback.textContent = t('tetris_enter_answer');
+    input.focus();
+    return;
+  }
+  if (Number(input.value) !== tetris.question.answer) {
+    feedback.textContent = t('tetris_incorrect');
+    input.select();
+    return;
+  }
+  tetris.score += 40;
+  let targetRow = -1;
+  for (let row = TETRIS_ROWS - 1; row >= 0; row--) {
+    if (tetris.board[row].some(Boolean)) {
+      targetRow = row;
+      break;
+    }
+  }
+  const clearedRow = targetRow >= 0;
+  if (clearedRow) {
+    tetris.board.splice(targetRow, 1);
+    tetris.board.unshift(Array(TETRIS_COLUMNS).fill(''));
+  }
+  feedback.textContent = t(clearedRow ? 'tetris_correct' : 'tetris_correct_no_row');
+  input.value = '';
+  updateTetrisQuestion();
+  updateTetrisUi();
+  renderTetrisBoard();
+  saveTetrisBest();
+}
+
+function openTetrisGame() {
+  document.getElementById('tetris-modal').hidden = false;
+  startTetrisGame();
+  document.querySelector('.tetris-dialog').focus();
+}
+
+function closeTetrisGame() {
+  clearInterval(tetrisTimer);
+  document.getElementById('tetris-modal').hidden = true;
+  tetris = null;
+  document.querySelector('[data-game="tetris"]')?.focus();
+}
+
+function makeArcadeChoices(answer) {
+  const choices = new Set([answer]);
+  while (choices.size < 4) {
+    const offset = Math.floor(Math.random() * 9) - 4;
+    if (offset) choices.add(Math.max(0, answer + offset));
+  }
+  const shuffled = Array.from(choices);
+  for (let i = shuffled.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
+  }
+  return shuffled;
+}
+
+function updateArcadeLabels() {
+  const gameLabels = {
+    balloon: ['game_balloon', 'arcade_instruction_balloon', 'arcade_canvas_balloon'],
+    duck: ['game_duck', 'arcade_instruction_duck', 'arcade_canvas_duck'],
+    tennis: ['game_tennis', 'arcade_instruction_tennis', 'arcade_canvas_tennis'],
+    fish: ['game_fish', 'arcade_instruction_fish', 'arcade_canvas_fish']
+  }[arcade.id];
+  if (!gameLabels) throw new Error(`Unknown arcade game: ${arcade.id}`);
+  document.getElementById('arcade-title').textContent = t(gameLabels[0]);
+  document.getElementById('arcade-instructions').textContent = t(gameLabels[1]);
+  document.getElementById('arcade-canvas').setAttribute('aria-label', t(gameLabels[2]));
+}
+
+function updateArcadeQuestion() {
+  arcade.question = makeMathQuestion(Math.floor(arcade.score / 50));
+  arcade.question.choices = makeArcadeChoices(arcade.question.answer);
+  document.getElementById('arcade-question').textContent =
+    `${arcade.question.a} ${arcade.question.symbol} ${arcade.question.b} = ?`;
+  document.getElementById('arcade-answers').innerHTML = arcade.question.choices
+    .map((answer) => `<button type="button" data-arcade-answer="${answer}">${answer}</button>`).join('');
+  let positions;
+  if (arcade.id === 'balloon') {
+    positions = arcade.question.choices.map((answer, index) => ({
+      answer, x: (index + .5) * ARCADE_WIDTH / 4 + (Math.random() * 24 - 12),
+      y: ARCADE_HEIGHT - 65 - index * 75, speed: 40 + index * 9, color: ARCADE_COLORS[index]
+    }));
+  } else if (arcade.id === 'tennis') {
+    positions = arcade.question.choices.map((answer, index) => ({
+      answer, x: index % 2 ? 540 : 410, y: index < 2 ? 130 : 270,
+      baseY: index < 2 ? 130 : 270, color: ARCADE_COLORS[index]
+    }));
+  } else if (arcade.id === 'fish') {
+    positions = arcade.question.choices.map((answer, index) => ({
+      answer, x: 110 + index * 140, y: 92 + index * 68, baseY: 92 + index * 68,
+      speed: index % 2 ? -42 - index * 7 : 42 + index * 7, color: ARCADE_COLORS[index]
+    }));
+  } else {
+    positions = arcade.question.choices.map((answer, index) => ({
+      answer, x: 70 + index * 166, y: 82 + index * 72, baseY: 82 + index * 72,
+      speed: (index % 2 ? -1 : 1) * (54 + index * 9), color: ARCADE_COLORS[index]
+    }));
+  }
+  arcade.targets = positions;
+  document.getElementById('arcade-feedback').textContent = '';
+}
+
+function startArcadeGame(gameId) {
+  cancelAnimationFrame(arcadeFrame);
+  arcade = {
+    id: gameId, score: 0, timeLeft: 45, paused: false, finished: false,
+    question: null, targets: [], animationTime: 0,
+    surface: getComputedStyle(document.body).getPropertyValue('--surface-soft').trim()
+  };
+  arcadePreviousTime = 0;
+  document.getElementById('arcade-modal').hidden = false;
+  document.getElementById('arcade-pause').disabled = false;
+  document.getElementById('arcade-feedback').textContent = '';
+  updateArcadeLabels();
+  updateArcadeQuestion();
+  updateArcadeUi();
+  renderArcadeScene();
+  document.querySelector('.arcade-dialog').focus();
+  arcadeFrame = requestAnimationFrame(tickArcadeGame);
+}
+
+function tickArcadeGame(timestamp) {
+  if (!arcade) return;
+  const delta = arcadePreviousTime ? Math.min((timestamp - arcadePreviousTime) / 1000, .05) : 0;
+  const displayedTime = Math.ceil(arcade.timeLeft);
+  arcadePreviousTime = timestamp;
+  if (!arcade.paused && !arcade.finished) {
+    arcade.timeLeft = Math.max(0, arcade.timeLeft - delta);
+    arcade.animationTime += delta;
+    arcade.targets.forEach((target) => {
+      if (arcade.id === 'balloon') {
+        target.y -= target.speed * delta;
+        if (target.y < -42) target.y = ARCADE_HEIGHT + 35;
+      } else if (arcade.id === 'fish') {
+        target.x += target.speed * delta;
+        if (target.x < 54 || target.x > ARCADE_WIDTH - 54) {
+          target.speed *= -1;
+          target.x = Math.max(54, Math.min(ARCADE_WIDTH - 54, target.x));
+        }
+        target.y = target.baseY + Math.sin(arcade.animationTime * 2.4 + target.answer) * 18;
+      } else if (arcade.id === 'tennis') {
+        target.y = target.baseY + Math.sin(arcade.animationTime * 3 + target.answer) * 9;
+      } else {
+        target.x += target.speed * delta;
+        if (target.x < 45 || target.x > ARCADE_WIDTH - 45) {
+          target.speed *= -1;
+          target.x = Math.max(45, Math.min(ARCADE_WIDTH - 45, target.x));
+        }
+      }
+    });
+    if (arcade.timeLeft <= 0) finishArcadeGame();
+  }
+  renderArcadeScene();
+  if (Math.ceil(arcade.timeLeft) !== displayedTime) updateArcadeUi();
+  if (!arcade.finished) arcadeFrame = requestAnimationFrame(tickArcadeGame);
+}
+
+function drawArcadeAnswer(context, x, y, answer, background = 'rgba(255,255,255,.94)') {
+  const label = String(answer);
+  context.font = '700 17px Segoe UI, Arial, sans-serif';
+  const width = Math.max(44, context.measureText(label).width + 20);
+  context.fillStyle = background;
+  context.fillRect(x - width / 2, y - 14, width, 28);
+  context.strokeStyle = 'rgba(52,54,76,.18)';
+  context.strokeRect(x - width / 2, y - 14, width, 28);
+  context.fillStyle = '#292a3c';
+  context.textAlign = 'center';
+  context.textBaseline = 'middle';
+  context.fillText(label, x, y + 1);
+}
+
+function drawArcadeBalloon(context, target) {
+  context.strokeStyle = 'rgba(91,91,112,.58)';
+  context.lineWidth = 1.5;
+  context.beginPath();
+  context.moveTo(target.x, target.y + 31);
+  context.quadraticCurveTo(target.x + 5, target.y + 47, target.x - 1, target.y + 60);
+  context.stroke();
+  context.fillStyle = target.color;
+  context.beginPath();
+  context.ellipse(target.x, target.y, 26, 33, 0, 0, Math.PI * 2);
+  context.fill();
+  context.beginPath();
+  context.moveTo(target.x - 5, target.y + 29);
+  context.lineTo(target.x + 5, target.y + 29);
+  context.lineTo(target.x, target.y + 37);
+  context.closePath();
+  context.fill();
+  context.fillStyle = 'rgba(255,255,255,.24)';
+  context.beginPath();
+  context.ellipse(target.x - 8, target.y - 8, 5, 12, -.3, 0, Math.PI * 2);
+  context.fill();
+  drawArcadeAnswer(context, target.x, target.y, target.answer, 'rgba(255,255,255,.9)');
+}
+
+function drawArcadeDuck(context, target, index) {
+  const direction = target.speed >= 0 ? 1 : -1;
+  const y = target.baseY + Math.sin(arcade.animationTime * 5 + index) * 7;
+  context.save();
+  context.translate(target.x, y);
+  context.scale(direction, 1);
+  context.fillStyle = '#e9b64d';
+  context.beginPath();
+  context.ellipse(-4, 2, 25, 16, -.1, 0, Math.PI * 2);
+  context.fill();
+  context.fillStyle = '#f3cf75';
+  context.beginPath();
+  context.ellipse(-9, -5, 13, 8 + Math.sin(arcade.animationTime * 11 + index) * 2, -.25, 0, Math.PI * 2);
+  context.fill();
+  context.beginPath();
+  context.ellipse(17, -13, 11, 11, 0, 0, Math.PI * 2);
+  context.fill();
+  context.fillRect(7, -13, 10, 17);
+  context.fillStyle = '#e97946';
+  context.beginPath();
+  context.moveTo(26, -13);
+  context.lineTo(39, -9);
+  context.lineTo(26, -5);
+  context.closePath();
+  context.fill();
+  context.fillStyle = '#302b25';
+  context.beginPath();
+  context.arc(20, -16, 1.7, 0, Math.PI * 2);
+  context.fill();
+  context.strokeStyle = '#a86c33';
+  context.lineWidth = 2;
+  context.beginPath();
+  context.moveTo(-10, 16);
+  context.lineTo(-12, 21);
+  context.lineTo(-18, 21);
+  context.moveTo(3, 16);
+  context.lineTo(4, 21);
+  context.lineTo(10, 21);
+  context.stroke();
+  context.restore();
+  drawArcadeAnswer(context, target.x, y - 42, target.answer);
+}
+
+function drawArcadeFish(context, target) {
+  const direction = target.speed >= 0 ? 1 : -1;
+  context.save();
+  context.translate(target.x, target.y);
+  context.scale(direction, 1);
+  context.fillStyle = target.color;
+  context.beginPath();
+  context.moveTo(-22, 0);
+  context.lineTo(-42, -15);
+  context.lineTo(-39, 15);
+  context.closePath();
+  context.fill();
+  context.beginPath();
+  context.ellipse(0, 0, 27, 18, 0, 0, Math.PI * 2);
+  context.fill();
+  context.fillStyle = 'rgba(255,255,255,.34)';
+  context.beginPath();
+  context.moveTo(-5, -2);
+  context.lineTo(5, -18);
+  context.lineTo(13, -2);
+  context.closePath();
+  context.fill();
+  context.fillStyle = '#fff';
+  context.beginPath();
+  context.arc(14, -5, 4, 0, Math.PI * 2);
+  context.fill();
+  context.fillStyle = '#253348';
+  context.beginPath();
+  context.arc(15, -5, 1.8, 0, Math.PI * 2);
+  context.fill();
+  context.restore();
+  drawArcadeAnswer(context, target.x, target.y + 1, target.answer, 'rgba(255,255,255,.92)');
+}
+
+function drawArcadeTennis(context) {
+  context.fillStyle = '#26875f';
+  context.fillRect(22, 28, ARCADE_WIDTH - 44, ARCADE_HEIGHT - 56);
+  context.strokeStyle = 'rgba(255,255,255,.82)';
+  context.lineWidth = 2;
+  context.strokeRect(34, 40, ARCADE_WIDTH - 68, ARCADE_HEIGHT - 80);
+  context.setLineDash([6, 5]);
+  context.beginPath();
+  context.moveTo(320, 40);
+  context.lineTo(320, ARCADE_HEIGHT - 40);
+  context.stroke();
+  context.setLineDash([]);
+
+  const paddleY = arcade.paddleY || 200;
+  context.fillStyle = '#f6d46b';
+  context.fillRect(62, paddleY - 38, 12, 76);
+  context.fillStyle = '#f5f7fb';
+  context.fillRect(566, 164 + Math.sin(arcade.animationTime * 3) * 45, 12, 72);
+  const ballX = 320 + Math.sin(arcade.animationTime * 2.5) * 100;
+  const ballY = 200 + Math.sin(arcade.animationTime * 4) * 72;
+  context.fillStyle = '#fff';
+  context.beginPath();
+  context.arc(ballX, ballY, 8, 0, Math.PI * 2);
+  context.fill();
+
+  arcade.targets.forEach((target) => {
+    context.fillStyle = 'rgba(255,255,255,.94)';
+    context.strokeStyle = target.color;
+    context.lineWidth = 4;
+    context.beginPath();
+    context.arc(target.x, target.y, 34, 0, Math.PI * 2);
+    context.fill();
+    context.stroke();
+    context.fillStyle = '#253348';
+    context.font = '700 19px Segoe UI, Arial, sans-serif';
+    context.textAlign = 'center';
+    context.textBaseline = 'middle';
+    context.fillText(String(target.answer), target.x, target.y);
+  });
+}
+
+function renderArcadeScene() {
+  if (!arcade) return;
+  const canvas = document.getElementById('arcade-canvas');
+  const context = canvas.getContext('2d');
+  if (!context) {
+    console.error('Could not render math arcade game: canvas is unavailable.');
+    return;
+  }
+  context.clearRect(0, 0, ARCADE_WIDTH, ARCADE_HEIGHT);
+  context.fillStyle = arcade.surface || '#fbfbfe';
+  context.fillRect(0, 0, ARCADE_WIDTH, ARCADE_HEIGHT);
+  if (arcade.id === 'tennis') {
+    drawArcadeTennis(context);
+    return;
+  }
+  if (arcade.id === 'fish') {
+    const water = context.createLinearGradient(0, 0, 0, ARCADE_HEIGHT);
+    water.addColorStop(0, '#b9ebf5');
+    water.addColorStop(1, '#e3f7ef');
+    context.fillStyle = water;
+    context.fillRect(0, 0, ARCADE_WIDTH, ARCADE_HEIGHT);
+    context.fillStyle = 'rgba(255,255,255,.58)';
+    for (let index = 0; index < 12; index++) {
+      const x = (index * 67 + 24) % ARCADE_WIDTH;
+      const y = ARCADE_HEIGHT - ((arcade.animationTime * 24 + index * 43) % ARCADE_HEIGHT);
+      context.beginPath();
+      context.arc(x, y, 4 + index % 4, 0, Math.PI * 2);
+      context.fill();
+    }
+    context.fillStyle = 'rgba(46,145,111,.42)';
+    for (let x = 12; x < ARCADE_WIDTH; x += 38) {
+      context.fillRect(x, ARCADE_HEIGHT - 20 - (x % 3) * 5, 3, 18);
+    }
+  } else if (arcade.id === 'balloon') {
+    context.fillStyle = 'rgba(114,173,222,.13)';
+    [[105, 50], [310, 78], [525, 46]].forEach(([x, y]) => {
+      context.beginPath();
+      context.arc(x, y, 22, 0, Math.PI * 2);
+      context.arc(x + 24, y + 5, 17, 0, Math.PI * 2);
+      context.arc(x - 20, y + 8, 15, 0, Math.PI * 2);
+      context.fill();
+    });
+  } else {
+    context.fillStyle = 'rgba(69,168,124,.2)';
+    context.fillRect(0, ARCADE_HEIGHT - 20, ARCADE_WIDTH, 20);
+    context.fillStyle = 'rgba(69,168,124,.35)';
+    for (let x = 14; x < ARCADE_WIDTH; x += 38) {
+      context.fillRect(x, ARCADE_HEIGHT - 33 - (x % 3) * 5, 3, 16);
+    }
+  }
+  arcade.targets.forEach((target, index) => {
+    if (arcade.id === 'balloon') drawArcadeBalloon(context, target);
+    else if (arcade.id === 'fish') drawArcadeFish(context, target);
+    else drawArcadeDuck(context, target, index);
+  });
+}
+
+function updateArcadeUi() {
+  if (!arcade) return;
+  document.getElementById('arcade-score').textContent = arcade.score;
+  document.getElementById('arcade-time').textContent = Math.ceil(arcade.timeLeft);
+  document.getElementById('arcade-best').textContent = state.gameBest[arcade.id] || 0;
+  document.getElementById('arcade-pause').textContent = t(arcade.paused ? 'arcade_resume' : 'arcade_pause');
+  document.getElementById('arcade-pause').disabled = arcade.finished;
+  document.querySelectorAll('#arcade-answers button').forEach((button) => {
+    button.disabled = arcade.paused || arcade.finished;
+  });
+  document.getElementById('arcade-hint').disabled = arcade.finished;
+  const overlay = document.getElementById('arcade-overlay');
+  overlay.hidden = !arcade.paused && !arcade.finished;
+  document.getElementById('arcade-overlay-title').textContent = t(arcade.finished ? 'arcade_game_over' : 'arcade_paused');
+  document.getElementById('arcade-overlay-message').textContent = arcade.finished
+    ? formatMessage('arcade_final_score', { score: arcade.score }) : '';
+}
+
+function saveArcadeBest() {
+  const previousBest = state.gameBest[arcade.id] || 0;
+  if (arcade.score <= previousBest) return;
+  state.gameBest[arcade.id] = arcade.score;
+  saveState();
+  renderGames();
+}
+
+function handleArcadeChoice(answer) {
+  if (!arcade || arcade.paused || arcade.finished) return;
+  const feedback = document.getElementById('arcade-feedback');
+  if (Number(answer) !== arcade.question.answer) {
+    feedback.textContent = t('arcade_wrong');
+    return;
+  }
+  arcade.score += 10;
+  updateArcadeQuestion();
+  feedback.textContent = t('arcade_correct');
+  saveArcadeBest();
+  updateArcadeUi();
+}
+
+function finishArcadeGame() {
+  if (!arcade || arcade.finished) return;
+  arcade.finished = true;
+  saveArcadeBest();
+  updateArcadeUi();
+}
+
+function closeArcadeGame() {
+  const gameId = arcade?.id;
+  cancelAnimationFrame(arcadeFrame);
+  arcade = null;
+  document.getElementById('arcade-modal').hidden = true;
+  if (gameId) document.querySelector(`[data-game="${gameId}"]`)?.focus();
 }
 
 function renderProgress() {
@@ -1011,9 +1788,90 @@ document.getElementById('games-grid').addEventListener('click', (event) => {
   const button = event.target.closest('[data-game]');
   if (!button) return;
   const gameId = button.dataset.game;
+  if (gameId === 'tetris') {
+    openTetrisGame();
+    return;
+  }
+  if (gameId === 'balloon' || gameId === 'duck' || gameId === 'tennis' || gameId === 'fish') {
+    startArcadeGame(gameId);
+    return;
+  }
   const gameSkills = { story: 'wordProblems', fraction: 'fractions', speed: 'distance', volume: 'volume' };
   const selectedSkill = gameSkills[gameId] || (gameId === 'mix' ? skillInfo[Math.floor(Math.random() * skillInfo.length)].id : 'multiplication');
   startQuiz(selectedSkill, gameId);
+});
+document.getElementById('tetris-close').addEventListener('click', closeTetrisGame);
+document.getElementById('tetris-modal').addEventListener('click', (event) => {
+  if (event.target.id === 'tetris-modal') closeTetrisGame();
+});
+document.getElementById('tetris-restart').addEventListener('click', startTetrisGame);
+document.getElementById('tetris-pause').addEventListener('click', () => {
+  if (!tetris || tetris.over) return;
+  tetris.paused = !tetris.paused;
+  updateTetrisUi();
+});
+document.getElementById('tetris-check').addEventListener('click', checkTetrisAnswer);
+document.getElementById('tetris-answer').addEventListener('keydown', (event) => {
+  if (event.key === 'Enter') checkTetrisAnswer();
+});
+document.getElementById('tetris-hint').addEventListener('click', () => {
+  if (!tetris) return;
+  const keys = ['math_hint_add', 'math_hint_sub', 'math_hint_mul', 'math_hint_div'];
+  const hint = formatMessage(keys[tetris.question.operation], { a: tetris.question.a, b: tetris.question.b });
+  document.getElementById('tetris-feedback').textContent = hint;
+  document.getElementById('tetris-hint').setAttribute('aria-expanded', 'true');
+});
+document.getElementById('tetris-controls').addEventListener('click', (event) => {
+  const control = event.target.closest('[data-tetris-control]')?.dataset.tetrisControl;
+  if (control === 'left') moveTetrisPiece(-1, 0);
+  else if (control === 'right') moveTetrisPiece(1, 0);
+  else if (control === 'down') moveTetrisPiece(0, 1);
+  else if (control === 'rotate') rotateTetrisPiece();
+  else if (control === 'drop') dropTetrisPiece();
+});
+document.getElementById('arcade-close').addEventListener('click', closeArcadeGame);
+document.getElementById('arcade-modal').addEventListener('click', (event) => {
+  if (event.target.id === 'arcade-modal') closeArcadeGame();
+});
+document.getElementById('arcade-restart').addEventListener('click', () => {
+  if (arcade) startArcadeGame(arcade.id);
+});
+document.getElementById('arcade-pause').addEventListener('click', () => {
+  if (!arcade || arcade.finished) return;
+  arcade.paused = !arcade.paused;
+  updateArcadeUi();
+});
+document.getElementById('arcade-hint').addEventListener('click', () => {
+  if (!arcade) return;
+  const keys = ['math_hint_add', 'math_hint_sub', 'math_hint_mul', 'math_hint_div'];
+  const question = arcade.question;
+  document.getElementById('arcade-feedback').textContent = formatMessage(keys[question.operation], {
+    a: question.a, b: question.b
+  });
+});
+document.getElementById('arcade-answers').addEventListener('click', (event) => {
+  const button = event.target.closest('[data-arcade-answer]');
+  if (button) handleArcadeChoice(button.dataset.arcadeAnswer);
+});
+document.getElementById('arcade-canvas').addEventListener('pointermove', (event) => {
+  if (!arcade || arcade.id !== 'tennis' || arcade.paused || arcade.finished) return;
+  const bounds = event.currentTarget.getBoundingClientRect();
+  arcade.paddleY = Math.max(78, Math.min(322, (event.clientY - bounds.top) * ARCADE_HEIGHT / bounds.height));
+});
+document.getElementById('arcade-canvas').addEventListener('pointerdown', (event) => {
+  if (!arcade || arcade.paused || arcade.finished) return;
+  event.preventDefault();
+  const canvas = event.currentTarget;
+  const bounds = canvas.getBoundingClientRect();
+  const x = (event.clientX - bounds.left) * ARCADE_WIDTH / bounds.width;
+  const y = (event.clientY - bounds.top) * ARCADE_HEIGHT / bounds.height;
+  const hit = arcade.targets.find((target) => {
+    if (arcade.id === 'balloon') return Math.abs(x - target.x) < 29 && Math.abs(y - target.y) < 39;
+    const targetY = arcade.id === 'duck' ? target.baseY : target.y;
+    const radius = arcade.id === 'tennis' ? 38 : arcade.id === 'fish' ? 52 : 48;
+    return Math.hypot(x - target.x, y - targetY) < radius;
+  });
+  if (hit) handleArcadeChoice(hit.answer);
 });
 document.getElementById('daily-start').addEventListener('click', () => startQuiz(skillInfo[Math.floor(Math.random() * skillInfo.length)].id, '', true));
 document.getElementById('check-answer').addEventListener('click', checkAnswer);
@@ -1038,6 +1896,41 @@ document.getElementById('quiz-modal').addEventListener('click', (event) => {
   }
 });
 document.addEventListener('keydown', (event) => {
+  if (!document.getElementById('arcade-modal').hidden) {
+    if (event.key === 'Escape') {
+      closeArcadeGame();
+      return;
+    }
+    if (event.key.toLowerCase() === 'p') {
+      document.getElementById('arcade-pause').click();
+      return;
+    }
+    if (/^[1-4]$/.test(event.key)) {
+      handleArcadeChoice(arcade.question.choices[Number(event.key) - 1]);
+    }
+    return;
+  }
+  if (!document.getElementById('tetris-modal').hidden) {
+    if (event.key === 'Escape') {
+      closeTetrisGame();
+      return;
+    }
+    if (event.target.id === 'tetris-answer') return;
+    const controls = {
+      ArrowLeft: () => moveTetrisPiece(-1, 0),
+      ArrowRight: () => moveTetrisPiece(1, 0),
+      ArrowDown: () => moveTetrisPiece(0, 1),
+      ArrowUp: rotateTetrisPiece,
+      ' ': dropTetrisPiece,
+      p: () => document.getElementById('tetris-pause').click(),
+      P: () => document.getElementById('tetris-pause').click()
+    };
+    if (controls[event.key]) {
+      event.preventDefault();
+      controls[event.key]();
+    }
+    return;
+  }
   if (event.key === 'Escape') {
     if (!document.getElementById('shape-modal').hidden) closeToolModal('shape-modal');
     else if (!document.getElementById('fraction-modal').hidden) closeToolModal('fraction-modal');

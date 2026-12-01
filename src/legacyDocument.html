@@ -1,0 +1,309 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f7fb">
+  <meta name="description" content="SM-MATH makes building math skills feel like an adventure.">
+  <title>SM-MATH — Legacy app markup</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" aria-label="Main navigation">
+      <a class="brand" href="#" data-page-link="dashboard" aria-label="SM-MATH home">
+        <span class="brand-mark">∑</span>
+        <span>SM<span class="brand-accent">·</span>MATH</span>
+      </a>
+      <div class="nav-caption" data-i18n="workspace">WORKSPACE</div>
+      <nav class="main-nav">
+        <button class="nav-link active" data-page-link="dashboard"><span class="nav-icon">⌂</span><span data-i18n="home">Home</span></button>
+        <button class="nav-link" data-page-link="practice"><span class="nav-icon">▦</span><span data-i18n="practice">Practice</span><span class="nav-count">6</span></button>
+        <button class="nav-link" data-page-link="games"><span class="nav-icon">♧</span><span data-i18n="games">Math games</span></button>
+        <button class="nav-link" data-page-link="progress"><span class="nav-icon">↗</span><span data-i18n="progress">My progress</span></button>
+      </nav>
+      <div class="nav-caption nav-caption-more" data-i18n="personal">PERSONAL</div>
+      <nav class="main-nav">
+        <button class="nav-link" data-page-link="settings"><span class="nav-icon">⚙</span><span data-i18n="settings">Settings</span></button>
+      </nav>
+      <div class="sidebar-spacer"></div>
+      <div class="streak-card">
+        <div class="streak-top"><span class="streak-flame">♨</span><span data-i18n="streak">Your streak</span><span class="streak-days"><b id="streak-number">3</b> <span data-i18n="days">days</span></span></div>
+        <div class="streak-dots" aria-label="Three day streak"><i class="done"></i><i class="done"></i><i class="done"></i><i></i><i></i><i></i><i></i></div>
+        <p data-i18n="streak_message">Keep it going! A little practice every day adds up.</p>
+      </div>
+      <button class="profile-chip" id="profile-button">
+        <span class="avatar" id="sidebar-avatar">S</span>
+        <span class="profile-copy"><b id="sidebar-name">Sam</b><small data-i18n="math_explorer">Math explorer</small></span>
+        <span class="profile-more">···</span>
+      </button>
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar">
+        <div class="breadcrumb"><span data-i18n="learning_space">Learning space</span><span class="crumb-divider">/</span><b id="current-section" data-i18n="home">Home</b></div>
+        <div class="topbar-actions">
+          <label class="language-picker" aria-label="Language">
+            <span>◎</span>
+            <select id="language-select">
+              <option value="en">EN</option>
+              <option value="sv">SV</option>
+              <option value="ar">عربي</option>
+            </select>
+          </label>
+          <button class="icon-button theme-toggle" id="theme-toggle" aria-label="Toggle dark mode" title="Toggle dark mode">☾</button>
+          <button class="top-avatar avatar" id="top-avatar" aria-label="Open profile">S</button>
+        </div>
+      </header>
+
+      <section class="page-view active" id="page-dashboard">
+        <div class="welcome-row">
+          <div>
+            <p class="eyebrow"><span class="sparkle">✳</span> <span data-i18n="your_learning_journey">YOUR LEARNING JOURNEY</span></p>
+            <h1><span data-i18n="welcome_back">Welcome back</span>, <span id="welcome-name">Sam</span> <span class="wave">✦</span></h1>
+            <p class="welcome-subtitle" data-i18n="welcome_subtitle">Ready to make today a little more brilliant?</p>
+          </div>
+          <button class="level-pill" id="level-button"><span class="level-dot"></span><span data-i18n="level">Level</span> <b id="level-label">1</b><span>⌄</span></button>
+        </div>
+
+        <div class="hero-card">
+          <div class="hero-copy">
+            <span class="hero-label"><span>✦</span> <span data-i18n="daily_challenge">YOUR DAILY CHALLENGE</span></span>
+            <h2 data-i18n="hero_title">Small steps.<br>Big brain energy.</h2>
+            <p data-i18n="hero_description">A few minutes of math today gets you one step closer to champion.</p>
+            <button class="button button-light" id="daily-start"><span data-i18n="start_challenge">Start today's challenge</span><span>→</span></button>
+          </div>
+          <div class="hero-art" aria-hidden="true">
+            <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+            <div class="floating-math math-a">÷</div><div class="floating-math math-b">+</div><div class="floating-math math-c">×</div>
+            <div class="math-sun">∑</div>
+            <div class="hero-note">you<br>got this!</div>
+          </div>
+          <div class="hero-counter"><b id="daily-count">0</b><span>/ 5 <span data-i18n="today">today</span></span><i class="counter-track"><i id="daily-progress"></i></i></div>
+        </div>
+
+        <div class="stats-grid">
+          <article class="stat-card"><span class="stat-icon stat-violet">✦</span><div><span class="stat-label" data-i18n="total_points">TOTAL POINTS</span><b id="points-total">0</b></div><span class="stat-trend">↗</span></article>
+          <article class="stat-card"><span class="stat-icon stat-yellow">★</span><div><span class="stat-label" data-i18n="stars_earned">STARS EARNED</span><b id="stars-total">0</b></div><span class="stat-trend">✧</span></article>
+          <article class="stat-card"><span class="stat-icon stat-green">✓</span><div><span class="stat-label" data-i18n="problems_solved">PROBLEMS SOLVED</span><b id="solved-total">0</b></div><span class="stat-trend">↗</span></article>
+          <article class="stat-card"><span class="stat-icon stat-blue">♨</span><div><span class="stat-label" data-i18n="day_streak">DAY STREAK</span><b><span id="stat-streak">3</span> <small data-i18n="days">days</small></b></div><span class="stat-trend">✧</span></article>
+        </div>
+
+        <div class="section-heading">
+          <div><p class="eyebrow" data-i18n="pick_up_where">PICK UP WHERE YOU LEFT OFF</p><h2 data-i18n="your_learning_path">Your learning path</h2></div>
+          <button class="text-button" data-go="practice"><span data-i18n="see_all_skills">See all skills</span> <span>→</span></button>
+        </div>
+        <div class="skills-grid" id="dashboard-skills"></div>
+        <div class="bottom-grid">
+          <section class="mini-panel champion-panel">
+            <div class="panel-heading"><div><p class="eyebrow" data-i18n="next_milestone">NEXT MILESTONE</p><h3 id="champion-title" data-i18n="champion_status">Champion status</h3></div><span class="trophy-icon">♛</span></div>
+            <p class="panel-description" data-i18n="champion_description">Earn points as you learn and unlock your Champion title.</p>
+            <div class="milestone-line"><div class="milestone-track"><i id="champion-progress"></i></div><span id="champion-points">0 / 500 XP</span></div>
+          </section>
+          <section class="mini-panel tip-panel">
+            <div class="tip-icon">✧</div><div><p class="eyebrow" data-i18n="math_moment">MATH MOMENT</p><h3 data-i18n="tip_title">A little trick for you</h3><p class="panel-description" data-i18n="tip_description">Multiplying by 9? Multiply by 10, then take away one group.</p></div>
+            <span class="tip-doodle" aria-hidden="true">9×</span>
+          </section>
+        </div>
+      </section>
+
+      <section class="page-view" id="page-practice">
+        <div class="page-intro"><p class="eyebrow" data-i18n="your_learning_journey">YOUR LEARNING JOURNEY</p><h1 data-i18n="practice">Practice</h1><p data-i18n="practice_intro">Choose a skill and build your confidence, one question at a time.</p></div>
+        <section class="tables-reference">
+          <div class="tables-heading"><div><p class="eyebrow" data-i18n="reference_library">REFERENCE LIBRARY</p><h2 data-i18n="times_tables">Times tables</h2><p data-i18n="times_tables_intro">Keep every multiplication table close at hand.</p></div><button class="button button-outline" id="toggle-times-tables" aria-expanded="false"><span data-i18n="show_tables">View all tables</span><span>⌄</span></button></div>
+          <div class="times-tables-grid" id="times-tables-grid" hidden></div>
+        </section>
+        <div class="skills-grid practice-grid" id="practice-skills"></div>
+      </section>
+
+      <section class="page-view" id="page-games">
+        <div class="page-intro"><p class="eyebrow" data-i18n="play_learn">PLAY & LEARN</p><h1 data-i18n="games">Math games</h1><p data-i18n="games_intro">Mix up your skills, beat your best, and have a little fun.</p></div>
+        <div class="games-grid" id="games-grid"></div>
+      </section>
+
+      <section class="page-view" id="page-progress">
+        <div class="page-intro"><p class="eyebrow" data-i18n="your_learning_journey">YOUR LEARNING JOURNEY</p><h1 data-i18n="progress">My progress</h1><p data-i18n="progress_intro">Every problem you solve is a step forward. Look how far you've come!</p></div>
+        <div class="progress-overview" id="progress-overview"></div>
+        <div class="section-heading progress-heading"><div><p class="eyebrow" data-i18n="skill_breakdown">SKILL BREAKDOWN</p><h2 data-i18n="your_learning_path">Your learning path</h2></div></div>
+        <div class="skills-grid" id="progress-skills"></div>
+      </section>
+
+      <section class="page-view" id="page-settings">
+        <div class="page-intro"><p class="eyebrow" data-i18n="make_it_yours">MAKE IT YOURS</p><h1 data-i18n="settings">Settings</h1><p data-i18n="settings_intro">Set up SM-MATH just the way you like it.</p></div>
+        <div class="settings-card">
+          <div class="settings-section"><div class="settings-title"><span class="setting-icon">◉</span><div><h3 data-i18n="your_profile">Your profile</h3><p data-i18n="profile_description">A few details to make your learning space yours.</p></div></div>
+            <div class="profile-form">
+              <label class="profile-upload"><span class="avatar upload-avatar" id="settings-avatar">S</span><span><b data-i18n="profile_picture">Profile picture</b><small data-i18n="upload_picture">Upload a picture from your device</small></span><input type="file" id="avatar-upload" accept="image/*"><span class="button button-outline" data-i18n="upload">Upload</span></label>
+              <label class="field-label"><span data-i18n="your_name">Your name</span><input id="name-input" type="text" maxlength="24" placeholder="Your name"></label>
+              <label class="field-label"><span data-i18n="starting_level">Starting level</span><select id="level-select"><option value="1" data-i18n="level_1">Getting started</option><option value="2" data-i18n="level_2">Finding my flow</option><option value="3" data-i18n="level_3">Ready for a challenge</option><option value="4" data-i18n="level_4">Math whiz</option></select></label>
+              <button class="button button-primary save-profile" id="save-profile" data-i18n="save_changes">Save changes</button>
+            </div>
+          </div>
+          <div class="settings-section"><div class="settings-title"><span class="setting-icon">☼</span><div><h3 data-i18n="appearance">Appearance</h3><p data-i18n="appearance_description">Choose how SM-MATH looks on this device.</p></div></div>
+            <div class="appearance-options"><button class="appearance-option selected" data-theme-option="light"><span class="theme-preview light-preview">☼</span><b data-i18n="light_mode">Light mode</b><span class="option-check">✓</span></button><button class="appearance-option" data-theme-option="dark"><span class="theme-preview dark-preview">☾</span><b data-i18n="dark_mode">Dark mode</b><span class="option-check">✓</span></button></div>
+            <div class="accent-row"><span data-i18n="accent_color">Accent color</span><div class="accent-options"><button class="accent-swatch selected" data-accent="violet" aria-label="Violet" title="Violet"></button><button class="accent-swatch" data-accent="blue" aria-label="Blue" title="Blue"></button><button class="accent-swatch" data-accent="teal" aria-label="Teal" title="Teal"></button><button class="accent-swatch" data-accent="coral" aria-label="Coral" title="Coral"></button></div></div>
+          </div>
+          <div class="settings-section language-settings"><div class="settings-title"><span class="setting-icon">文</span><div><h3 data-i18n="language">Language</h3><p data-i18n="language_description">Pick the language you want to learn in.</p></div></div><select id="settings-language"><option value="en">English</option><option value="sv">Svenska</option><option value="ar">العربية</option></select></div>
+          <p class="local-note" data-i18n="local_note">Your progress and settings are saved locally on this device.</p>
+        </div>
+      </section>
+
+      <footer class="app-footer"><span>SM<span class="brand-accent">·</span>MATH</span><span data-i18n="footer_note">A brighter way to build your math skills.</span><span>✦</span></footer>
+    </main>
+  </div>
+
+  <div class="modal-backdrop" id="quiz-modal" hidden>
+    <section class="quiz-modal" role="dialog" aria-modal="true" aria-labelledby="quiz-title">
+      <button class="modal-close" id="quiz-close" aria-label="Close">×</button>
+      <div class="quiz-progress"><span id="quiz-step-label">QUESTION 1 OF 5</span><span class="quiz-status"><span id="quiz-timer" hidden></span><span id="quiz-score-label">✦ 0 XP</span></span></div>
+      <div class="quiz-track"><i id="quiz-track-fill"></i></div>
+      <span class="quiz-skill-icon" id="quiz-icon">＋</span>
+      <p class="eyebrow" id="quiz-skill-name">ADDITION</p>
+      <span class="difficulty-pill" id="quiz-difficulty" hidden></span>
+      <h2 id="quiz-title">Let's warm up!</h2>
+      <div class="question-card"><p id="question-text">What is 4 + 3?</p>
+        <section class="distance-visual" id="distance-visualization" aria-labelledby="distance-visual-title" hidden>
+          <h3 id="distance-visual-title" data-i18n="distance_visual_title">A journey in equal time intervals</h3>
+          <div class="distance-visual-header">
+            <div><span data-i18n="distance_total_label">Total distance</span><b id="distance-total"></b></div>
+            <div><span data-i18n="distance_time_label">Total time</span><b id="distance-time"></b></div>
+          </div>
+          <div class="distance-visual-route" id="distance-route" role="img">
+            <span class="distance-route-start" aria-hidden="true">🚴</span>
+            <div class="distance-segments" id="distance-segments"></div>
+            <span class="distance-route-finish" aria-hidden="true">⚑</span>
+          </div>
+          <p class="distance-equation" id="distance-equation"></p>
+          <p class="distance-visual-caption" data-i18n="distance_visual_caption">Each equal section represents one hour. The distance traveled in one hour is the average speed.</p>
+        </section>
+        <div class="answer-row"><input id="answer-input" type="number" inputmode="decimal" autocomplete="off" aria-label="Your answer"><button class="button button-primary" id="check-answer"><span data-i18n="check_answer">Check answer</span><span>→</span></button></div><div class="tool-launch-row"><button class="tool-launch" id="open-workpad" hidden>✎ <span data-i18n="open_workpad">Use in-app workpad</span></button><button class="tool-launch" id="share-to-notes" hidden>▤ <span data-i18n="share_to_notes">Send problem to Notes</span></button><button class="tool-launch" id="open-fraction-visualizer" hidden>▦ <span data-i18n="visualize_fraction">Visualize this fraction</span></button><button class="tool-launch" id="open-shape-visualizer" hidden>⬡ <span data-i18n="explore_shape">Explore the shape</span></button></div>
+        <p class="notes-share-help" id="notes-share-help" data-i18n="notes_share_help" hidden>On phones and tablets, choose a Notes app from the share menu.</p>
+        <section class="workpad-panel" id="workpad-panel" hidden><div class="workpad-heading"><div><b data-i18n="long_division_workpad">Long division workpad</b><small data-i18n="workpad_tip">Write with your finger, mouse, or stylus.</small></div><button class="small-action" id="clear-workpad" data-i18n="clear_work">Clear</button></div><canvas id="workpad-canvas" width="640" height="240" aria-label="Drawing area for working out the long division problem"></canvas></section>
+      </div>
+      <div class="quiz-feedback" id="quiz-feedback" aria-live="polite"></div>
+      <div class="quiz-footer"><button class="hint-button" id="hint-button">☼ <span data-i18n="need_a_hint">Need a hint?</span></button><span class="quiz-reward">✦ <span data-i18n="earn_up_to">Earn up to</span> 25 XP</span></div>
+      <div class="quiz-hint" id="quiz-hint" hidden></div>
+    </section>
+  </div>
+  <div class="modal-backdrop tetris-backdrop" id="tetris-modal" hidden>
+    <section class="tetris-dialog" role="dialog" aria-modal="true" aria-labelledby="tetris-title" tabindex="-1">
+      <button class="modal-close" id="tetris-close" data-i18n-aria-label="close" aria-label="Close">×</button>
+      <header class="tetris-heading">
+        <span class="tetris-mark" aria-hidden="true">▦</span>
+        <div><p class="eyebrow" data-i18n="tetris_eyebrow">MATH ARCADE</p><h2 id="tetris-title" data-i18n="game_tetris">Math Tetris</h2></div>
+      </header>
+      <div class="tetris-layout">
+        <div class="tetris-board-column">
+          <div class="tetris-board-shell">
+            <canvas id="tetris-board" width="250" height="500" data-i18n-aria-label="tetris_board_aria" aria-label="Tetris playfield"></canvas>
+            <div class="tetris-board-overlay" id="tetris-overlay" hidden><b id="tetris-overlay-title"></b><span id="tetris-overlay-message"></span></div>
+          </div>
+          <div class="tetris-controls" id="tetris-controls" data-i18n-aria-label="tetris_controls" aria-label="Game controls">
+            <button type="button" data-tetris-control="rotate" data-i18n-aria-label="tetris_rotate" aria-label="Rotate">↻</button>
+            <button type="button" data-tetris-control="left" data-i18n-aria-label="tetris_left" aria-label="Move left">←</button>
+            <button type="button" data-tetris-control="down" data-i18n-aria-label="tetris_down" aria-label="Move down">↓</button>
+            <button type="button" data-tetris-control="right" data-i18n-aria-label="tetris_right" aria-label="Move right">→</button>
+            <button type="button" data-tetris-control="drop" data-i18n-aria-label="tetris_drop" aria-label="Drop">⬇</button>
+          </div>
+        </div>
+        <div class="tetris-side-panel">
+          <div class="tetris-stats">
+            <div><span data-i18n="tetris_score">Score</span><b id="tetris-score">0</b></div>
+            <div><span data-i18n="tetris_lines">Lines</span><b id="tetris-lines">0</b></div>
+            <div><span data-i18n="tetris_level">Level</span><b id="tetris-level">1</b></div>
+            <div><span data-i18n="tetris_best">Best</span><b id="tetris-best">0</b></div>
+          </div>
+          <section class="tetris-challenge">
+            <p class="eyebrow" data-i18n="tetris_math_challenge">Solve to clear a row</p>
+            <h3 id="tetris-question">6 × 7 = ?</h3>
+            <div class="tetris-answer-row"><input id="tetris-answer" type="number" inputmode="numeric" autocomplete="off" data-i18n-aria-label="tetris_answer_aria" aria-label="Your answer"><button class="button button-primary" id="tetris-check" data-i18n="tetris_check">Check</button></div>
+            <p class="tetris-feedback" id="tetris-feedback" aria-live="polite"></p>
+            <button class="hint-button" id="tetris-hint">☼ <span data-i18n="tetris_hint_button">Hint</span></button>
+          </section>
+          <div class="tetris-actions">
+            <button class="button button-outline" id="tetris-pause" data-i18n="tetris_pause">Pause</button>
+            <button class="button button-outline" id="tetris-restart" data-i18n="tetris_restart">Restart</button>
+          </div>
+          <p class="tetris-instructions" data-i18n="tetris_instructions">Move and rotate falling blocks. Solve each equation to blast away the lowest row.</p>
+          <p class="tetris-key-help" data-i18n="tetris_key_help">Arrow keys move · ↑ rotates · Space drops · P pauses</p>
+        </div>
+      </div>
+    </section>
+  </div>
+  <div class="modal-backdrop arcade-backdrop" id="arcade-modal" hidden>
+    <section class="arcade-dialog" role="dialog" aria-modal="true" aria-labelledby="arcade-title" tabindex="-1">
+      <button class="modal-close" id="arcade-close" data-i18n-aria-label="close" aria-label="Close">×</button>
+      <header class="arcade-heading">
+        <div><p class="eyebrow" data-i18n="arcade_eyebrow">MATH ARCADE</p><h2 id="arcade-title">Balloon Pop Math</h2></div>
+        <div class="arcade-stats">
+          <div><span data-i18n="arcade_score">Score</span><b id="arcade-score">0</b></div>
+          <div><span data-i18n="arcade_time">Time</span><b><span id="arcade-time">45</span>s</b></div>
+          <div><span data-i18n="arcade_best">Best</span><b id="arcade-best">0</b></div>
+        </div>
+      </header>
+      <div class="arcade-stage-shell">
+        <canvas id="arcade-canvas" width="640" height="400" data-i18n-aria-label="arcade_canvas_balloon" aria-label="Tap the balloon with the correct answer."></canvas>
+        <div class="arcade-overlay" id="arcade-overlay" hidden><b id="arcade-overlay-title"></b><span id="arcade-overlay-message"></span></div>
+      </div>
+      <section class="arcade-question-panel" aria-labelledby="arcade-question">
+        <p class="eyebrow" data-i18n="arcade_solve_label">Find the answer</p>
+        <h3 id="arcade-question" data-i18n-aria-label="arcade_question_aria">6 × 7 = ?</h3>
+        <div class="arcade-answer-choices" id="arcade-answers" role="group" data-i18n-aria-label="arcade_choices_aria" aria-label="Choose an answer"></div>
+        <p class="arcade-feedback" id="arcade-feedback" aria-live="polite"></p>
+      </section>
+      <div class="arcade-actions">
+        <button class="hint-button" id="arcade-hint">☼ <span data-i18n="arcade_hint">Hint</span></button>
+        <div><button class="button button-outline" id="arcade-pause" data-i18n="arcade_pause">Pause</button><button class="button button-outline" id="arcade-restart" data-i18n="arcade_restart">Restart</button></div>
+      </div>
+      <p class="arcade-instructions" id="arcade-instructions"></p>
+      <p class="arcade-controls-help" data-i18n="arcade_controls_help">Tap a target or choose an answer below. Press 1–4 to answer, P to pause.</p>
+    </section>
+  </div>
+  <div class="modal-backdrop tool-backdrop" id="fraction-modal" hidden>
+    <section class="tool-modal fraction-modal" role="dialog" aria-modal="true" aria-labelledby="fraction-modal-title">
+      <button class="modal-close" id="fraction-modal-close" aria-label="Close">×</button>
+      <span class="tool-modal-icon fraction-tool-icon">½</span>
+      <p class="eyebrow" data-i18n="visual_learning">VISUAL LEARNING</p>
+      <h2 id="fraction-modal-title" data-i18n="fraction_visualizer_title">See the fraction</h2>
+      <p class="tool-modal-intro" id="fraction-problem"></p>
+      <div class="fraction-groups" id="fraction-groups"></div>
+      <div class="fraction-equation" id="fraction-equation"></div>
+      <p class="visualizer-explanation" id="fraction-explanation"></p>
+      <button class="button button-primary modal-done" id="fraction-modal-done" data-i18n="got_it">Got it</button>
+    </section>
+  </div>
+  <div class="modal-backdrop tool-backdrop" id="shape-modal" hidden>
+    <section class="tool-modal shape-modal" role="dialog" aria-modal="true" aria-labelledby="shape-modal-title">
+      <button class="modal-close" id="shape-modal-close" aria-label="Close">×</button>
+      <span class="tool-modal-icon shape-tool-icon">⬡</span>
+      <p class="eyebrow" data-i18n="visual_learning">VISUAL LEARNING</p>
+      <h2 id="shape-modal-title" data-i18n="shape_explorer_title">Explore area and volume</h2>
+      <p class="tool-modal-intro" id="shape-problem"></p>
+      <div class="shape-layer-picker"><span data-i18n="cross_section_layer">Cross-section layer</span><div id="shape-layer-buttons"></div></div>
+      <div class="shape-layer-overview"><p class="shape-layer-status" id="shape-layer-status"></p><div class="shape-layer-stack" id="shape-layer-stack" role="img"></div></div>
+      <div class="shape-workspace"><div class="shape-cross-section" id="shape-cross-section" role="grid" aria-label="Cross-section made of unit squares"></div><button class="shape-trash" id="shape-trash" type="button">⌫ <span data-i18n="drag_to_remove">Drag a square here to remove it</span></button></div>
+      <div class="shape-metrics"><div><span data-i18n="cross_section_area">Cross-section area</span><b id="shape-area-value">0 square units</b></div><span class="shape-multiply">×</span><div><span data-i18n="number_of_layers">Layers</span><b id="shape-layer-count">0</b></div><span class="shape-equals">=</span><div class="shape-volume-metric"><span data-i18n="current_volume">Current volume</span><b id="shape-volume-value">0 cubic units</b></div></div>
+      <p class="shape-hint" id="shape-hint" hidden></p>
+      <div class="shape-actions"><button class="hint-button" id="shape-hint-button">☼ <span data-i18n="shape_hint_button">Show a hint</span></button><button class="small-action" id="shape-reset" data-i18n="reset_shape">Reset shape</button></div>
+    </section>
+  </div>
+  <div class="modal-backdrop onboarding-backdrop" id="onboarding-modal" hidden>
+    <section class="onboarding-modal" role="dialog" aria-modal="true" aria-labelledby="onboarding-title">
+      <span class="onboarding-mark">∑</span>
+      <p class="eyebrow" data-i18n="first_steps">YOUR FIRST STEPS</p>
+      <h2 id="onboarding-title" data-i18n="onboarding_title">Math is a journey. Let's find your starting point.</h2>
+      <p class="onboarding-intro" data-i18n="onboarding_description">How are you feeling about math right now?</p>
+      <label class="field-label onboarding-name"><span data-i18n="your_name">Your name</span><input id="onboarding-name" type="text" maxlength="24" autocomplete="given-name" placeholder="Your name"></label>
+      <div class="level-choices" role="radiogroup" aria-label="Choose your math level">
+        <button class="level-choice selected" data-onboarding-level="1" role="radio" aria-checked="true"><span>🌱</span><span><b data-i18n="level_1">Getting started</b><small data-i18n="level_1_description">I'm still learning the basics</small></span><i>✓</i></button>
+        <button class="level-choice" data-onboarding-level="2" role="radio" aria-checked="false"><span>🌿</span><span><b data-i18n="level_2">Finding my flow</b><small data-i18n="level_2_description">I know some things, let's practice</small></span><i>✓</i></button>
+        <button class="level-choice" data-onboarding-level="3" role="radio" aria-checked="false"><span>🚀</span><span><b data-i18n="level_3">Ready for a challenge</b><small data-i18n="level_3_description">Give me something to think about</small></span><i>✓</i></button>
+        <button class="level-choice" data-onboarding-level="4" role="radio" aria-checked="false"><span>✨</span><span><b data-i18n="level_4">Math whiz</b><small data-i18n="level_4_description">I'm ready for the tricky stuff</small></span><i>✓</i></button>
+      </div>
+      <button class="button button-primary onboarding-start" id="onboarding-start"><span data-i18n="lets_go">Let's get started</span><span>→</span></button>
+    </section>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
