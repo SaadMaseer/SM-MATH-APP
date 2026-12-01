@@ -148,8 +148,12 @@ h1, h2, h3, p { margin-top: 0; }
 .times-table-row:last-child { border-bottom: 0; }
 .times-table-row b { color: var(--text); font-weight: 700; }
 .games-grid { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 15px; }
-.game-card { position: relative; min-height: 210px; padding: 19px; overflow: hidden; border: 1px solid var(--line); border-radius: 14px; background: var(--surface); }
-.game-art { width: 50px; height: 50px; display: grid; place-items: center; margin-bottom: 14px; border-radius: 15px; font-size: 25px; }
+.game-card { position: relative; min-height: 210px; padding: 19px; overflow: hidden; border: 1px solid var(--line); border-radius: 14px; background: var(--surface); animation: game-card-arrive .42s ease both; animation-delay: var(--game-delay, 0ms); transition: transform .18s ease, border-color .18s ease, box-shadow .18s ease; }
+.game-card:hover, .game-card:focus-within { transform: translateY(-4px); border-color: #c9bdf5; box-shadow: 0 12px 25px rgba(58,43,111,.10); }
+.game-art { width: 50px; height: 50px; display: grid; place-items: center; margin-bottom: 14px; border-radius: 15px; font-size: 25px; transition: transform .2s ease; }
+.game-card:hover .game-art, .game-card:focus-within .game-art { animation: game-icon-pop .48s ease; }
+@keyframes game-card-arrive { from { opacity: 0; transform: translateY(12px) scale(.98); } to { opacity: 1; transform: translateY(0) scale(1); } }
+@keyframes game-icon-pop { 0%, 100% { transform: scale(1) rotate(0); } 45% { transform: scale(1.16) rotate(-8deg); } 75% { transform: scale(.96) rotate(5deg); } }
 .game-card h3 { margin: 0 0 7px; font-size: 15px; }
 .game-card p { max-width: 230px; margin: 0 0 17px; color: var(--muted); font-size: 10px; line-height: 1.6; }
 .game-card .button { padding: 9px 13px; }
@@ -227,6 +231,8 @@ h1, h2, h3, p { margin-top: 0; }
 .tool-launch-row { display: flex; justify-content: center; flex-wrap: wrap; gap: 8px; margin-top: 13px; }
 .tool-launch { padding: 7px 10px; border: 1px solid var(--line); border-radius: 7px; color: var(--purple); background: var(--surface); font-size: 9px; font-weight: 700; cursor: pointer; }
 .tool-launch[hidden] { display: none; }
+.notes-share-help { margin: 8px 0 0; color: var(--muted); font-size: 8px; line-height: 1.45; text-align: center; }
+.notes-share-help[hidden] { display: none; }
 .workpad-panel { margin-top: 12px; padding: 11px; border: 1px solid var(--line); border-radius: 9px; background: var(--surface); }
 .workpad-panel[hidden] { display: none; }
 .workpad-heading { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 8px; }
@@ -452,4 +458,12 @@ body.dark .hero-card .math-sun { color: #5f49bc; }
   .shape-trash { min-height: 46px; min-width: 100%; max-width: none; grid-auto-flow: column; justify-content: center; }
   .shape-metrics { flex-wrap: wrap; }
   .app-footer > span:nth-child(2) { max-width: 170px; text-align: center; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .game-card, .game-card:hover, .game-card:focus-within, .game-art, .game-card:hover .game-art, .game-card:focus-within .game-art {
+    animation: none;
+    transform: none;
+    transition: none;
+  }
 }

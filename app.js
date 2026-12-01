@@ -24,7 +24,13 @@ const translations = {
     champion_title_earned: 'Champion title unlocked!',
     accent_color: 'Accent color', reference_library: 'REFERENCE LIBRARY', times_tables: 'Multiplication tables', table_label: 'Table of {number}',
     times_tables_intro: 'Keep every multiplication table close at hand.', show_tables: 'View all tables', hide_tables: 'Hide tables',
-    open_workpad: 'Open working pad', visualize_fraction: 'Visualize this fraction', explore_shape: 'Explore the shape',
+    open_workpad: 'Use in-app workpad', share_to_notes: 'Send problem to Notes',
+    notes_share_help: 'On phones and tablets, choose a Notes app from the share menu.',
+    notes_share_unavailable: 'Sharing is unavailable here. Use the in-app workpad, or copy the problem into Notes manually.',
+    notes_share_failed: 'Could not open the share menu. Try the in-app workpad instead.',
+    notes_copy_failed: 'Could not copy the problem. Try the in-app workpad instead.',
+    problem_copied: 'Problem copied. Open Notes and paste it into a new note.',
+    visualize_fraction: 'Visualize this fraction', explore_shape: 'Explore the shape',
     distance_visual_title: 'Trip at a glance', distance_total_label: 'Total distance', distance_time_label: 'Total time', distance_distance_unit: 'km', distance_hour_unit: 'h',
     distance_route_aria: 'The route is split into {time} equal one-hour sections; the distance for each section is unknown.',
     distance_visual_caption: 'Each equal section represents one hour. The distance traveled in one hour is the average speed.',
@@ -50,7 +56,11 @@ const translations = {
     quiz_title: "Let's warm up!", next_question: 'Next question', finish: 'Finish', quiz_complete: 'Fantastic work!', completed_message: 'You finished this set. Your progress has been saved.',
     champion_unlocked: 'Champion title unlocked! You are a true math champion!', profile_required: 'Add your name in Settings to personalize your profile.',
     game_quick: 'Quick-fire', game_quick_desc: 'How many can you solve before the timer runs out?', game_mix: 'Skill mixer', game_mix_desc: 'A little bit of everything in one fun challenge.',
-    game_story: 'Math quest', game_story_desc: 'Solve real-life puzzles about speed, shapes, and more.', play_now: 'Play now', best_score: 'BEST',
+    game_story: 'Math quest', game_story_desc: 'Solve real-life puzzles about speed, shapes, and more.',
+    game_fraction: 'Fraction Frenzy', game_fraction_desc: 'Race through fraction questions before the clock runs out.',
+    game_speed: 'Speed Sprint', game_speed_desc: 'Solve distance, time, and speed questions against the clock.',
+    game_volume: 'Volume Builder', game_volume_desc: 'Explore shapes and calculate volume in five challenges.',
+    play_now: 'Play now', best_score: 'BEST',
     solved: 'solved', points: 'points', accuracy: 'Accuracy', title_explorer: 'Math explorer', title_champion: 'Champion',
     level_1: 'Getting started', level_2: 'Finding my flow', level_3: 'Ready for a challenge', level_4: 'Math whiz',
     first_steps: 'YOUR FIRST STEPS', onboarding_title: "Math is a journey. Let's find your starting point.", onboarding_description: 'How are you feeling about math right now?',
@@ -83,7 +93,13 @@ const translations = {
     champion_title_earned: 'Mästartiteln är upplåst!',
     accent_color: 'Accentfärg', reference_library: 'REFERENSBIBLIOTEK', times_tables: 'Multiplikationstabeller', table_label: '{number}:ans tabell',
     times_tables_intro: 'Ha alla multiplikationstabeller nära till hands.', show_tables: 'Visa alla tabeller', hide_tables: 'Dölj tabeller',
-    open_workpad: 'Öppna arbetsyta', visualize_fraction: 'Visa bråket visuellt', explore_shape: 'Utforska formen',
+    open_workpad: 'Använd arbetsytan i appen', share_to_notes: 'Skicka uppgiften till Anteckningar',
+    notes_share_help: 'På telefoner och surfplattor väljer du en anteckningsapp i delningsmenyn.',
+    notes_share_unavailable: 'Delning är inte tillgänglig här. Använd arbetsytan i appen eller kopiera uppgiften till Anteckningar manuellt.',
+    notes_share_failed: 'Det gick inte att öppna delningsmenyn. Prova arbetsytan i appen i stället.',
+    notes_copy_failed: 'Det gick inte att kopiera uppgiften. Prova arbetsytan i appen i stället.',
+    problem_copied: 'Uppgiften har kopierats. Öppna Anteckningar och klistra in den i en ny anteckning.',
+    visualize_fraction: 'Visa bråket visuellt', explore_shape: 'Utforska formen',
     distance_visual_title: 'Resan i korthet', distance_total_label: 'Total sträcka', distance_time_label: 'Total tid', distance_distance_unit: 'km', distance_hour_unit: 'h',
     distance_route_aria: 'Resan är uppdelad i {time} lika långa entimmesdelar; sträckan i varje del är okänd.',
     distance_visual_caption: 'Varje lika stor del motsvarar en timme. Sträckan du färdas på en timme är medelhastigheten.',
@@ -109,7 +125,11 @@ const translations = {
     quiz_title: 'Dags att värma upp!', next_question: 'Nästa fråga', finish: 'Avsluta', quiz_complete: 'Fantastiskt jobbat!', completed_message: 'Du är klar med omgången. Dina framsteg har sparats.',
     champion_unlocked: 'Du har låst upp mästartiteln! Vilken mattestjärna!', profile_required: 'Lägg till ditt namn i inställningarna för en personlig profil.',
     game_quick: 'Snabbrunda', game_quick_desc: 'Hur många tal hinner du lösa innan tiden går ut?', game_mix: 'Färdighetsmix', game_mix_desc: 'Lite av allt i en rolig utmaning.',
-    game_story: 'Matteäventyr', game_story_desc: 'Lös kluriga vardagsproblem om fart, former och mer.', play_now: 'Spela nu', best_score: 'REKORD',
+    game_story: 'Matteäventyr', game_story_desc: 'Lös kluriga vardagsproblem om fart, former och mer.',
+    game_fraction: 'Bråkjakten', game_fraction_desc: 'Lös bråktal innan tiden tar slut.',
+    game_speed: 'Hastighetsjakten', game_speed_desc: 'Träna på sträcka, tid och hastighet mot klockan.',
+    game_volume: 'Volymbyggaren', game_volume_desc: 'Utforska former och räkna ut deras volym i fem utmaningar.',
+    play_now: 'Spela nu', best_score: 'REKORD',
     solved: 'lösta', points: 'poäng', accuracy: 'Träffsäkerhet', title_explorer: 'Matteutforskare', title_champion: 'Mästare',
     level_1: 'Kom igång', level_2: 'Hitta flytet', level_3: 'Redo för utmaningar', level_4: 'Matteproffs',
     first_steps: 'DINA FÖRSTA STEG', onboarding_title: 'Matte är en resa. Vi hittar din startpunkt.', onboarding_description: 'Hur känns matte för dig just nu?',
@@ -142,7 +162,13 @@ const translations = {
     champion_title_earned: 'تم فتح لقب البطل!',
     accent_color: 'اللون المميز', reference_library: 'مكتبة المراجع', times_tables: 'جداول الضرب', table_label: 'جدول العدد {number}',
     times_tables_intro: 'اجعل جميع جداول الضرب في متناولك.', show_tables: 'عرض جميع الجداول', hide_tables: 'إخفاء الجداول',
-    open_workpad: 'افتح مساحة الحل', visualize_fraction: 'اعرض الكسر بصرياً', explore_shape: 'استكشف الشكل',
+    open_workpad: 'استخدم مساحة الحل داخل التطبيق', share_to_notes: 'أرسل المسألة إلى الملاحظات',
+    notes_share_help: 'على الهاتف أو الجهاز اللوحي، اختر تطبيق الملاحظات من قائمة المشاركة.',
+    notes_share_unavailable: 'المشاركة غير متاحة هنا. استخدم مساحة الحل داخل التطبيق أو انسخ المسألة إلى الملاحظات يدوياً.',
+    notes_share_failed: 'تعذر فتح قائمة المشاركة. استخدم مساحة الحل داخل التطبيق.',
+    notes_copy_failed: 'تعذر نسخ المسألة. استخدم مساحة الحل داخل التطبيق.',
+    problem_copied: 'تم نسخ المسألة. افتح الملاحظات والصقها في ملاحظة جديدة.',
+    visualize_fraction: 'اعرض الكسر بصرياً', explore_shape: 'استكشف الشكل',
     distance_visual_title: 'ملخص الرحلة', distance_total_label: 'المسافة الكلية', distance_time_label: 'الزمن الكلي', distance_distance_unit: 'كم', distance_hour_unit: 'س',
     distance_route_aria: 'المسار مقسم إلى {time} فترات متساوية مدتها ساعة، والمسافة في كل فترة غير معروفة.',
     distance_visual_caption: 'يمثل كل جزء متساوٍ ساعة واحدة. المسافة المقطوعة في ساعة واحدة هي متوسط السرعة.',
@@ -168,7 +194,11 @@ const translations = {
     quiz_title: 'لنبدأ بالإحماء!', next_question: 'السؤال التالي', finish: 'إنهاء', quiz_complete: 'أحسنت عملاً!', completed_message: 'أنهيت هذه المجموعة. تم حفظ تقدمك.',
     champion_unlocked: 'لقد فتحت لقب البطل! أنت بطل رياضيات حقيقي!', profile_required: 'أضف اسمك في الإعدادات لتخصيص ملفك الشخصي.',
     game_quick: 'تحدي السرعة', game_quick_desc: 'كم مسألة يمكنك حلها قبل انتهاء الوقت؟', game_mix: 'مزيج المهارات', game_mix_desc: 'قليل من كل شيء في تحدٍ ممتع.',
-    game_story: 'مغامرة الرياضيات', game_story_desc: 'حل ألغازاً من الحياة اليومية عن السرعة والأشكال وغيرها.', play_now: 'العب الآن', best_score: 'الأفضل',
+    game_story: 'مغامرة الرياضيات', game_story_desc: 'حل ألغازاً من الحياة اليومية عن السرعة والأشكال وغيرها.',
+    game_fraction: 'سباق الكسور', game_fraction_desc: 'حل مسائل الكسور قبل انتهاء الوقت.',
+    game_speed: 'سباق السرعة', game_speed_desc: 'حل مسائل المسافة والزمن والسرعة قبل انتهاء الوقت.',
+    game_volume: 'باني الحجم', game_volume_desc: 'استكشف الأشكال واحسب أحجامها في خمسة تحديات.',
+    play_now: 'العب الآن', best_score: 'الأفضل',
     solved: 'مسائل محلولة', points: 'نقطة', accuracy: 'الدقة', title_explorer: 'مستكشف الرياضيات', title_champion: 'بطل',
     level_1: 'البداية', level_2: 'اكتشف أسلوبك', level_3: 'مستعد للتحدي', level_4: 'عبقري رياضيات',
     first_steps: 'خطواتك الأولى', onboarding_title: 'الرياضيات رحلة. لنجد نقطة البداية المناسبة لك.', onboarding_description: 'كيف تشعر تجاه الرياضيات الآن؟',
@@ -361,9 +391,12 @@ function renderGames() {
   const games = [
     { id: 'quick', icon: '⚡', tint: '#fff3d8', color: '#e7a12d', title: 'game_quick', desc: 'game_quick_desc' },
     { id: 'mix', icon: '✳', tint: '#eeeaff', color: '#7658e8', title: 'game_mix', desc: 'game_mix_desc' },
-    { id: 'story', icon: '◈', tint: '#e4f7ef', color: '#2ca982', title: 'game_story', desc: 'game_story_desc' }
+    { id: 'story', icon: '◈', tint: '#e4f7ef', color: '#2ca982', title: 'game_story', desc: 'game_story_desc' },
+    { id: 'fraction', icon: '½', tint: '#f0edff', color: '#7658e8', title: 'game_fraction', desc: 'game_fraction_desc' },
+    { id: 'speed', icon: '🚴', tint: '#eaf2ff', color: '#5c91d4', title: 'game_speed', desc: 'game_speed_desc' },
+    { id: 'volume', icon: '⬡', tint: '#fff1e5', color: '#d88747', title: 'game_volume', desc: 'game_volume_desc' }
   ];
-  document.getElementById('games-grid').innerHTML = games.map((game) => `<article class="game-card">
+  document.getElementById('games-grid').innerHTML = games.map((game, index) => `<article class="game-card" style="--game-delay:${index * 55}ms">
     <span class="game-best">${t('best_score')} · ${state.gameBest[game.id] || 0}</span>
     <span class="game-art" style="color:${game.color};background:${game.tint}">${game.icon}</span>
     <h3>${t(game.title)}</h3><p>${t(game.desc)}</p>
@@ -498,9 +531,10 @@ function longDivisionHint(dividend, divisor) {
 function startQuiz(skillId, gameId = '', dailyChallenge = false) {
   clearInterval(quizTimer);
   activeSkill = skillId;
+  const timedGame = ['quick', 'fraction', 'speed'].includes(gameId);
   quiz = {
-    index: 0, score: 0, correct: 0, skillsSolved: {}, total: gameId === 'quick' ? 8 : 5,
-    gameId, dailyChallenge, completed: false, seconds: gameId === 'quick' ? 30 : 0, question: newQuestion(skillId)
+    index: 0, score: 0, correct: 0, skillsSolved: {}, total: timedGame ? 8 : 5,
+    gameId, dailyChallenge, completed: false, seconds: timedGame ? 30 : 0, question: newQuestion(skillId)
   };
   document.getElementById('quiz-modal').hidden = false;
   document.getElementById('quiz-feedback').textContent = '';
@@ -529,6 +563,8 @@ function updateQuizLabels() {
   difficulty.hidden = !quiz.question.difficulty || quiz.completed;
   difficulty.textContent = quiz.question.difficulty ? t(quiz.question.difficulty) : '';
   document.getElementById('open-workpad').hidden = activeSkill !== 'longDivision' || quiz.completed;
+  document.getElementById('share-to-notes').hidden = activeSkill !== 'longDivision' || quiz.completed;
+  document.getElementById('notes-share-help').hidden = activeSkill !== 'longDivision' || quiz.completed;
   document.getElementById('open-fraction-visualizer').hidden = activeSkill !== 'fractions' || quiz.completed;
   document.getElementById('open-shape-visualizer').hidden = activeSkill !== 'volume' || quiz.completed;
   document.getElementById('workpad-panel').hidden = activeSkill !== 'longDivision' || !quiz.workpadOpen || quiz.completed;
@@ -573,6 +609,9 @@ function checkAnswer() {
       quiz.workpadPaths = [];
     }
     quiz.question = newQuestion(activeSkill);
+    quiz.shapeLab = null;
+    document.getElementById('shape-modal').hidden = true;
+    document.getElementById('shape-hint').hidden = true;
     input.value = '';
     feedback.textContent = '';
     feedback.className = 'quiz-feedback';
@@ -685,8 +724,17 @@ function showShapeVisualizer() {
     persistActiveQuiz();
   }
   const { length, width, height } = visualization;
-  if (!quiz.shapeLab) {
-    quiz.shapeLab = { length, width, height, activeLayer: 0, cells: Array(width * height).fill(true) };
+  if (!quiz.shapeLab
+      || quiz.shapeLab.questionText !== quiz.question.text
+      || quiz.shapeLab.length !== length
+      || quiz.shapeLab.width !== width
+      || quiz.shapeLab.height !== height
+      || !Array.isArray(quiz.shapeLab.cells)
+      || quiz.shapeLab.cells.length !== width * height) {
+    quiz.shapeLab = {
+      questionText: quiz.question.text, length, width, height, activeLayer: 0, cells: Array(width * height).fill(true)
+    };
+    persistActiveQuiz();
   }
   renderShapeVisualizer();
   document.getElementById('shape-modal').hidden = false;
@@ -743,6 +791,32 @@ function renderDistanceVisualization() {
   document.getElementById('distance-route').setAttribute('aria-label', formatMessage('distance_route_aria', { time }));
 }
 
+async function shareLongDivisionProblem() {
+  if (!quiz || activeSkill !== 'longDivision') return;
+  const problem = quiz.question.text;
+  if (typeof navigator.share === 'function') {
+    try {
+      await navigator.share({ title: t('long_division_workpad'), text: problem });
+    } catch (error) {
+      if (error.name === 'AbortError') return;
+      console.error('Could not share the long-division problem.', error);
+      showToast(t('notes_share_failed'));
+    }
+    return;
+  }
+  if (!navigator.clipboard?.writeText) {
+    showToast(t('notes_share_unavailable'));
+    return;
+  }
+  try {
+    await navigator.clipboard.writeText(problem);
+    showToast(t('problem_copied'));
+  } catch (error) {
+    console.error('Could not copy the long-division problem.', error);
+    showToast(t('notes_copy_failed'));
+  }
+}
+
 function resizeWorkpadCanvas() {
   const canvas = document.getElementById('workpad-canvas');
   if (!canvas || document.getElementById('workpad-panel').hidden) return;
@@ -786,6 +860,7 @@ document.getElementById('open-workpad').addEventListener('click', () => {
   requestAnimationFrame(resizeWorkpadCanvas);
   persistActiveQuiz();
 });
+document.getElementById('share-to-notes').addEventListener('click', shareLongDivisionProblem);
 document.getElementById('clear-workpad').addEventListener('click', () => {
   if (!quiz) return;
   quiz.workpadPaths = [];
@@ -936,7 +1011,8 @@ document.getElementById('games-grid').addEventListener('click', (event) => {
   const button = event.target.closest('[data-game]');
   if (!button) return;
   const gameId = button.dataset.game;
-  const selectedSkill = gameId === 'story' ? 'wordProblems' : gameId === 'mix' ? skillInfo[Math.floor(Math.random() * skillInfo.length)].id : 'multiplication';
+  const gameSkills = { story: 'wordProblems', fraction: 'fractions', speed: 'distance', volume: 'volume' };
+  const selectedSkill = gameSkills[gameId] || (gameId === 'mix' ? skillInfo[Math.floor(Math.random() * skillInfo.length)].id : 'multiplication');
   startQuiz(selectedSkill, gameId);
 });
 document.getElementById('daily-start').addEventListener('click', () => startQuiz(skillInfo[Math.floor(Math.random() * skillInfo.length)].id, '', true));
