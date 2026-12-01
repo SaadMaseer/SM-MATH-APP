@@ -65,6 +65,9 @@ const translations = {
     game_duck: 'Math Duck Hunt', game_duck_desc: 'Tap the moving duck with the right answer.',
     game_tennis: 'Table Tennis Math', game_tennis_desc: 'Return the ball by tapping the answer on your side of the table.',
     game_fish: 'Fish Math', game_fish_desc: 'Find and tap the swimming fish that carries the right answer.',
+    game_tictactoe: 'Math Tic-Tac-Toe', game_tictactoe_desc: 'Solve a problem to claim a square and beat the computer.',
+    game_memory: 'Math Picture Memory', game_memory_desc: 'Solve a problem, then find matching picture pairs.',
+    game_brickbreaker: 'Math Brick Breaker', game_brickbreaker_desc: 'Solve equations to launch multi-ball and clear the brick wall.',
     tetris_eyebrow: 'MATH ARCADE', tetris_board_aria: 'Tetris playfield', tetris_answer_aria: 'Your math answer', tetris_controls: 'Game controls',
     tetris_score: 'Score', tetris_lines: 'Lines', tetris_level: 'Level', tetris_best: 'Best',
     tetris_math_challenge: 'Solve to clear a row', tetris_check: 'Check', tetris_hint_button: 'Hint',
@@ -84,6 +87,32 @@ const translations = {
     arcade_canvas_fish: 'Tap the swimming fish showing the correct answer.',
     arcade_instruction_tennis: 'Solve the equation, then return the ball by tapping the matching answer on the table.',
     arcade_instruction_fish: 'Solve the equation, then tap the fish carrying that answer.',
+    arcade_canvas_tictactoe: 'Tic-Tac-Toe board. Solve a math question to choose an empty square.',
+    arcade_canvas_memory: 'Picture memory cards. Solve a math question to flip two cards.',
+    arcade_canvas_brickbreaker: 'Brick Breaker playfield. Move the paddle and solve equations to launch balls.',
+    arcade_instruction_tictactoe: 'Answer each math question to place an X. The computer places O after your turn.',
+    arcade_instruction_memory: 'Answer the equation, then flip two cards to find matching pictures.',
+    arcade_instruction_brickbreaker: 'Solve each equation to launch three balls. Move the paddle with touch or the arrow keys.',
+    arcade_controls_tictactoe: 'Solve the question, then tap or focus an empty square to place your X.',
+    arcade_controls_memory: 'Solve the question, then tap two cards. Match every pair of pictures.',
+    arcade_controls_brickbreaker: 'Move the paddle with touch or ← →. Solve the equation to launch three balls.',
+    ttt_solve_first: 'Solve the question to unlock your next move.',
+    ttt_pick_square: 'Correct! Choose an empty square.',
+    ttt_win: 'Three in a row! You win!',
+    ttt_draw: 'It is a draw!',
+    ttt_loss: 'The computer got three in a row.',
+    ttt_cell_empty: 'Square {number}, empty',
+    ttt_cell_mark: 'Square {number}, {mark}',
+    memory_card_hidden: 'Hidden picture card {number}',
+    memory_card_revealed: 'Picture card {number}: {picture}',
+    memory_match: 'A match! +20 points.',
+    memory_miss: 'Not a match. Try to remember the pictures.',
+    memory_complete: 'You found every picture pair!',
+    memory_solve_first: 'Solve the question to unlock two cards.',
+    memory_pick_cards: 'Correct! Pick two picture cards.',
+    brick_solve_launch: 'Solve the equation to launch three balls.',
+    brick_launched: 'Correct! Multi-ball launched!',
+    brick_win: 'Brick wall cleared!',
     arcade_solve_label: 'Find the answer', arcade_correct: 'Correct! +10 points!', arcade_wrong: 'Not that one — try another target.',
     arcade_hint: 'Hint', arcade_pause: 'Pause', arcade_resume: 'Resume', arcade_restart: 'Restart',
     arcade_paused: 'Paused', arcade_game_over: 'Time is up!', arcade_final_score: 'You scored {score} points. Play again?',
@@ -162,6 +191,9 @@ const translations = {
     game_duck: 'Mattejakt på ankor', game_duck_desc: 'Tryck på den rörliga ankan med rätt svar.',
     game_tennis: 'Mattetennis', game_tennis_desc: 'Returnera bollen genom att trycka på rätt svar på bordet.',
     game_fish: 'Fiskmatte', game_fish_desc: 'Hitta och tryck på fisken som visar rätt svar.',
+    game_tictactoe: 'Matteluffarschack', game_tictactoe_desc: 'Lös en uppgift, välj en ruta och försök besegra datorn.',
+    game_memory: 'Matteminne med bilder', game_memory_desc: 'Lös en uppgift och hitta sedan matchande bildpar.',
+    game_brickbreaker: 'Matte-arkanoid', game_brickbreaker_desc: 'Lös tal för att starta flera bollar och slå sönder tegelväggen.',
     tetris_eyebrow: 'MATTEARKAD', tetris_board_aria: 'Tetris-spelplan', tetris_answer_aria: 'Ditt mattesvar', tetris_controls: 'Spelkontroller',
     tetris_score: 'Poäng', tetris_lines: 'Rader', tetris_level: 'Nivå', tetris_best: 'Bästa',
     tetris_math_challenge: 'Lös talet och rensa en rad', tetris_check: 'Kontrollera', tetris_hint_button: 'Ledtråd',
@@ -181,6 +213,32 @@ const translations = {
     arcade_canvas_fish: 'Tryck på den simmande fisken med rätt svar.',
     arcade_instruction_tennis: 'Lös talet och returnera bollen genom att trycka på rätt svar på bordet.',
     arcade_instruction_fish: 'Lös talet och tryck sedan på fisken som visar svaret.',
+    arcade_canvas_tictactoe: 'Luffarschack. Lös en mattefråga för att välja en ledig ruta.',
+    arcade_canvas_memory: 'Bildminne. Lös en mattefråga för att vända två kort.',
+    arcade_canvas_brickbreaker: 'Arkanoid. Flytta plattan och lös tal för att starta bollarna.',
+    arcade_instruction_tictactoe: 'Svara rätt för att placera ett X. Datorn placerar ett O efter ditt drag.',
+    arcade_instruction_memory: 'Lös talet och vänd sedan två kort för att hitta matchande bilder.',
+    arcade_instruction_brickbreaker: 'Lös varje tal för att starta tre bollar. Flytta plattan med pekskärm eller piltangenter.',
+    arcade_controls_tictactoe: 'Lös frågan och tryck sedan på en ledig ruta för att placera ditt X.',
+    arcade_controls_memory: 'Lös frågan och tryck sedan på två kort. Hitta alla bildpar.',
+    arcade_controls_brickbreaker: 'Flytta plattan med pekskärm eller ← →. Lös talet för att starta tre bollar.',
+    ttt_solve_first: 'Lös frågan för att låsa upp ditt nästa drag.',
+    ttt_pick_square: 'Rätt! Välj en ledig ruta.',
+    ttt_win: 'Tre i rad! Du vann!',
+    ttt_draw: 'Det blev oavgjort!',
+    ttt_loss: 'Datorn fick tre i rad.',
+    ttt_cell_empty: 'Ruta {number}, tom',
+    ttt_cell_mark: 'Ruta {number}, {mark}',
+    memory_card_hidden: 'Dolt bildkort {number}',
+    memory_card_revealed: 'Bildkort {number}: {picture}',
+    memory_match: 'Ett par! +20 poäng.',
+    memory_miss: 'Inget par. Försök minnas bilderna.',
+    memory_complete: 'Du hittade alla bildpar!',
+    memory_solve_first: 'Lös frågan för att låsa upp två kort.',
+    memory_pick_cards: 'Rätt! Välj två bildkort.',
+    brick_solve_launch: 'Lös talet för att starta tre bollar.',
+    brick_launched: 'Rätt! Flera bollar är i spel!',
+    brick_win: 'Tegelväggen är borta!',
     arcade_solve_label: 'Hitta svaret', arcade_correct: 'Rätt! +10 poäng!', arcade_wrong: 'Inte den — prova ett annat mål.',
     arcade_hint: 'Ledtråd', arcade_pause: 'Pausa', arcade_resume: 'Fortsätt', arcade_restart: 'Börja om',
     arcade_paused: 'Pausat', arcade_game_over: 'Tiden är ute!', arcade_final_score: 'Du fick {score} poäng. Spela igen?',
@@ -259,6 +317,9 @@ const translations = {
     game_duck: 'صيد البط الرياضي', game_duck_desc: 'اضغط على البطة المتحركة التي تحمل الإجابة الصحيحة.',
     game_tennis: 'تنس الطاولة الرياضي', game_tennis_desc: 'أعد الكرة بالضغط على الإجابة الصحيحة على الطاولة.',
     game_fish: 'أسماك الرياضيات', game_fish_desc: 'ابحث عن السمكة التي تحمل الإجابة الصحيحة واضغط عليها.',
+    game_tictactoe: 'إكس-أو الرياضيات', game_tictactoe_desc: 'حل مسألة واختر مربعاً وحاول هزيمة الحاسوب.',
+    game_memory: 'ذاكرة الصور والرياضيات', game_memory_desc: 'حل مسألة ثم اعثر على أزواج الصور المتطابقة.',
+    game_brickbreaker: 'كسر الطوب بالرياضيات', game_brickbreaker_desc: 'حل المسائل لإطلاق عدة كرات وتحطيم جدار الطوب.',
     tetris_eyebrow: 'ألعاب الرياضيات', tetris_board_aria: 'لوحة لعبة تتريس', tetris_answer_aria: 'إجابتك الرياضية', tetris_controls: 'عناصر التحكم باللعبة',
     tetris_score: 'النقاط', tetris_lines: 'الصفوف', tetris_level: 'المستوى', tetris_best: 'الأفضل',
     tetris_math_challenge: 'حل المسألة لمسح صف', tetris_check: 'تحقق', tetris_hint_button: 'تلميح',
@@ -278,6 +339,32 @@ const translations = {
     arcade_canvas_fish: 'اضغط على السمكة السابحة التي تعرض الإجابة الصحيحة.',
     arcade_instruction_tennis: 'حل المسألة ثم أعد الكرة بالضغط على الإجابة المطابقة على الطاولة.',
     arcade_instruction_fish: 'حل المسألة ثم اضغط على السمكة التي تحمل الإجابة.',
+    arcade_canvas_tictactoe: 'لوحة إكس-أو. حل مسألة رياضية لاختيار مربع فارغ.',
+    arcade_canvas_memory: 'بطاقات ذاكرة الصور. حل مسألة لقلب بطاقتين.',
+    arcade_canvas_brickbreaker: 'لعبة كسر الطوب. حرّك المضرب وحل المسائل لإطلاق الكرات.',
+    arcade_instruction_tictactoe: 'أجب عن كل مسألة لوضع X. يضع الحاسوب O بعد دورك.',
+    arcade_instruction_memory: 'حل المسألة ثم اقلب بطاقتين للعثور على صورتين متطابقتين.',
+    arcade_instruction_brickbreaker: 'حل كل مسألة لإطلاق ثلاث كرات. حرّك المضرب باللمس أو الأسهم.',
+    arcade_controls_tictactoe: 'حل المسألة ثم اضغط على مربع فارغ لوضع X.',
+    arcade_controls_memory: 'حل المسألة ثم اضغط على بطاقتين. اعثر على كل الأزواج.',
+    arcade_controls_brickbreaker: 'حرّك المضرب باللمس أو ← →. حل المسألة لإطلاق ثلاث كرات.',
+    ttt_solve_first: 'حل المسألة لفتح حركتك التالية.',
+    ttt_pick_square: 'صحيح! اختر مربعاً فارغاً.',
+    ttt_win: 'ثلاثة على التوالي! لقد فزت!',
+    ttt_draw: 'تعادل!',
+    ttt_loss: 'حصل الحاسوب على ثلاثة على التوالي.',
+    ttt_cell_empty: 'المربع {number}، فارغ',
+    ttt_cell_mark: 'المربع {number}، {mark}',
+    memory_card_hidden: 'بطاقة صورة مخفية رقم {number}',
+    memory_card_revealed: 'بطاقة الصورة رقم {number}: {picture}',
+    memory_match: 'تطابق! +20 نقطة.',
+    memory_miss: 'لا يوجد تطابق. حاول تذكر الصور.',
+    memory_complete: 'وجدت كل أزواج الصور!',
+    memory_solve_first: 'حل المسألة لفتح بطاقتين.',
+    memory_pick_cards: 'صحيح! اختر بطاقتي صور.',
+    brick_solve_launch: 'حل المسألة لإطلاق ثلاث كرات.',
+    brick_launched: 'إجابة صحيحة! انطلقت الكرات!',
+    brick_win: 'تم تحطيم جدار الطوب!',
     arcade_solve_label: 'أوجد الإجابة', arcade_correct: 'إجابة صحيحة! +10 نقاط!', arcade_wrong: 'ليست هذه — جرّب هدفاً آخر.',
     arcade_hint: 'تلميح', arcade_pause: 'إيقاف مؤقت', arcade_resume: 'متابعة', arcade_restart: 'إعادة اللعب',
     arcade_paused: 'متوقفة مؤقتاً', arcade_game_over: 'انتهى الوقت!', arcade_final_score: 'حصلت على {score} نقطة. هل تلعب مجدداً؟',
@@ -427,6 +514,8 @@ function translatePage() {
   if (tetris) updateTetrisUi();
   if (arcade) {
     updateArcadeLabels();
+    if (arcade.id === 'tictactoe') renderTicTacToeBoard();
+    if (arcade.id === 'memory') renderMemoryBoard();
     updateArcadeUi();
   }
   document.getElementById('language-select').value = state.language;
@@ -514,7 +603,10 @@ function renderGames() {
     { id: 'balloon', icon: '🎈', tint: '#fff0f2', color: '#e76683', title: 'game_balloon', desc: 'game_balloon_desc' },
     { id: 'duck', icon: '🦆', tint: '#fff4dc', color: '#d29135', title: 'game_duck', desc: 'game_duck_desc' },
     { id: 'tennis', icon: '🏓', tint: '#e8f5ec', color: '#32966b', title: 'game_tennis', desc: 'game_tennis_desc' },
-    { id: 'fish', icon: '🐠', tint: '#e5f5ff', color: '#328bc4', title: 'game_fish', desc: 'game_fish_desc' }
+    { id: 'fish', icon: '🐠', tint: '#e5f5ff', color: '#328bc4', title: 'game_fish', desc: 'game_fish_desc' },
+    { id: 'tictactoe', icon: '⭕', tint: '#f0eaff', color: '#8064d8', title: 'game_tictactoe', desc: 'game_tictactoe_desc' },
+    { id: 'memory', icon: '🧠', tint: '#e9f4ff', color: '#4e97d1', title: 'game_memory', desc: 'game_memory_desc' },
+    { id: 'brickbreaker', icon: '🧱', tint: '#fff0ed', color: '#e55c67', title: 'game_brickbreaker', desc: 'game_brickbreaker_desc' }
   ];
   document.getElementById('games-grid').innerHTML = games.map((game, index) => `<article class="game-card" style="--game-delay:${index * 55}ms">
     <span class="game-best">${t('best_score')} · ${state.gameBest[game.id] || 0}</span>
@@ -816,12 +908,25 @@ function updateArcadeLabels() {
     balloon: ['game_balloon', 'arcade_instruction_balloon', 'arcade_canvas_balloon'],
     duck: ['game_duck', 'arcade_instruction_duck', 'arcade_canvas_duck'],
     tennis: ['game_tennis', 'arcade_instruction_tennis', 'arcade_canvas_tennis'],
-    fish: ['game_fish', 'arcade_instruction_fish', 'arcade_canvas_fish']
+    fish: ['game_fish', 'arcade_instruction_fish', 'arcade_canvas_fish'],
+    tictactoe: ['game_tictactoe', 'arcade_instruction_tictactoe', 'arcade_canvas_tictactoe', 'arcade_controls_tictactoe'],
+    memory: ['game_memory', 'arcade_instruction_memory', 'arcade_canvas_memory', 'arcade_controls_memory'],
+    brickbreaker: ['game_brickbreaker', 'arcade_instruction_brickbreaker', 'arcade_canvas_brickbreaker', 'arcade_controls_brickbreaker']
   }[arcade.id];
   if (!gameLabels) throw new Error(`Unknown arcade game: ${arcade.id}`);
   document.getElementById('arcade-title').textContent = t(gameLabels[0]);
   document.getElementById('arcade-instructions').textContent = t(gameLabels[1]);
-  document.getElementById('arcade-canvas').setAttribute('aria-label', t(gameLabels[2]));
+  const canvas = document.getElementById('arcade-canvas');
+  const ticBoard = document.getElementById('arcade-tic-board');
+  const memoryBoard = document.getElementById('arcade-memory-board');
+  canvas.hidden = arcade.id === 'tictactoe' || arcade.id === 'memory';
+  canvas.dataset.control = arcade.id === 'brickbreaker' ? 'paddle' : '';
+  canvas.setAttribute('aria-label', t(gameLabels[2]));
+  ticBoard.hidden = arcade.id !== 'tictactoe';
+  ticBoard.setAttribute('aria-label', t(gameLabels[2]));
+  memoryBoard.hidden = arcade.id !== 'memory';
+  memoryBoard.setAttribute('aria-label', t(gameLabels[2]));
+  document.getElementById('arcade-controls-help').textContent = t(gameLabels[3] || 'arcade_controls_help');
 }
 
 function updateArcadeQuestion() {
@@ -831,6 +936,21 @@ function updateArcadeQuestion() {
     `${arcade.question.a} ${arcade.question.symbol} ${arcade.question.b} = ?`;
   document.getElementById('arcade-answers').innerHTML = arcade.question.choices
     .map((answer) => `<button type="button" data-arcade-answer="${answer}">${answer}</button>`).join('');
+  document.getElementById('arcade-feedback').textContent = '';
+  if (arcade.id === 'tictactoe') {
+    arcade.targets = [];
+    renderTicTacToeBoard();
+    return;
+  }
+  if (arcade.id === 'memory') {
+    arcade.targets = [];
+    renderMemoryBoard();
+    return;
+  }
+  if (arcade.id === 'brickbreaker') {
+    arcade.targets = [];
+    return;
+  }
   let positions;
   if (arcade.id === 'balloon') {
     positions = arcade.question.choices.map((answer, index) => ({
@@ -854,26 +974,251 @@ function updateArcadeQuestion() {
     }));
   }
   arcade.targets = positions;
-  document.getElementById('arcade-feedback').textContent = '';
+}
+
+function renderTicTacToeBoard() {
+  const board = document.getElementById('arcade-tic-board');
+  board.innerHTML = arcade.board.map((mark, index) => {
+    const label = mark
+      ? formatMessage('ttt_cell_mark', { number: index + 1, mark })
+      : formatMessage('ttt_cell_empty', { number: index + 1 });
+    const disabled = arcade.paused || arcade.finished || !arcade.turnUnlocked || Boolean(mark);
+    return `<button type="button" data-ttt-cell="${index}" data-mark="${mark || ''}" aria-label="${label}" aria-pressed="${Boolean(mark)}" ${disabled ? 'disabled' : ''}>${mark || ''}</button>`;
+  }).join('');
+}
+
+function getTicTacToeWinner(board) {
+  const lines = [
+    [0, 1, 2], [3, 4, 5], [6, 7, 8],
+    [0, 3, 6], [1, 4, 7], [2, 5, 8],
+    [0, 4, 8], [2, 4, 6]
+  ];
+  const line = lines.find(([a, b, c]) => board[a] && board[a] === board[b] && board[a] === board[c]);
+  return line ? board[line[0]] : '';
+}
+
+function findTicTacToeWinningMove(board, mark) {
+  for (let index = 0; index < board.length; index++) {
+    if (board[index]) continue;
+    const candidate = [...board];
+    candidate[index] = mark;
+    if (getTicTacToeWinner(candidate) === mark) return index;
+  }
+  return -1;
+}
+
+function chooseTicTacToeComputerMove(board) {
+  const win = findTicTacToeWinningMove(board, 'O');
+  if (win >= 0) return win;
+  const block = findTicTacToeWinningMove(board, 'X');
+  if (block >= 0) return block;
+  if (!board[4]) return 4;
+  const corners = [0, 2, 6, 8].filter((index) => !board[index]);
+  const available = board.map((mark, index) => mark ? -1 : index).filter((index) => index >= 0);
+  const options = corners.length ? corners : available;
+  return options[Math.floor(Math.random() * options.length)];
+}
+
+function handleTicTacToeMove(index) {
+  if (!arcade || arcade.paused || arcade.finished || !arcade.turnUnlocked || arcade.board[index]) return;
+  arcade.board[index] = 'X';
+  arcade.turnUnlocked = false;
+  renderTicTacToeBoard();
+  const winner = getTicTacToeWinner(arcade.board);
+  if (winner === 'X') {
+    document.getElementById('arcade-feedback').textContent = t('ttt_win');
+    finishArcadeGame('ttt_win');
+    return;
+  }
+  if (arcade.board.every(Boolean)) {
+    document.getElementById('arcade-feedback').textContent = t('ttt_draw');
+    finishArcadeGame('ttt_draw');
+    return;
+  }
+
+  arcade.board[chooseTicTacToeComputerMove(arcade.board)] = 'O';
+  renderTicTacToeBoard();
+  const computerWinner = getTicTacToeWinner(arcade.board);
+  if (computerWinner === 'O') {
+    document.getElementById('arcade-feedback').textContent = t('ttt_loss');
+    finishArcadeGame('ttt_loss');
+    return;
+  }
+  if (arcade.board.every(Boolean)) {
+    document.getElementById('arcade-feedback').textContent = t('ttt_draw');
+    finishArcadeGame('ttt_draw');
+    return;
+  }
+  updateArcadeQuestion();
+  document.getElementById('arcade-feedback').textContent = t('ttt_solve_first');
+  updateArcadeUi();
+}
+
+function makeMemoryDeck() {
+  const pictures = ['🍎', '🐢', '🚀', '🐳', '🦊', '🍉'];
+  const cards = pictures.flatMap((picture, pair) => [
+    { picture, pair, matched: false },
+    { picture, pair, matched: false }
+  ]);
+  for (let index = cards.length - 1; index > 0; index--) {
+    const randomIndex = Math.floor(Math.random() * (index + 1));
+    [cards[index], cards[randomIndex]] = [cards[randomIndex], cards[index]];
+  }
+  return cards;
+}
+
+function renderMemoryBoard() {
+  const board = document.getElementById('arcade-memory-board');
+  board.innerHTML = arcade.cards.map((card, index) => {
+    const revealed = card.matched || arcade.selectedCards.includes(index);
+    const label = revealed
+      ? formatMessage('memory_card_revealed', { number: index + 1, picture: card.picture })
+      : formatMessage('memory_card_hidden', { number: index + 1 });
+    const disabled = arcade.paused || arcade.finished || !arcade.turnUnlocked ||
+      arcade.selectedCards.length >= 2 || card.matched;
+    return `<button type="button" data-memory-card="${index}" aria-label="${label}" aria-pressed="${revealed}" data-matched="${card.matched}" ${disabled ? 'disabled' : ''}>${revealed ? card.picture : '✦'}</button>`;
+  }).join('');
+}
+
+function handleMemoryCard(index) {
+  const card = arcade?.cards[index];
+  if (!card || arcade.paused || arcade.finished || !arcade.turnUnlocked ||
+      arcade.selectedCards.length >= 2 || card.matched || arcade.selectedCards.includes(index)) return;
+  arcade.selectedCards.push(index);
+  renderMemoryBoard();
+  document.querySelector(`[data-memory-card="${index}"]`)?.focus();
+  if (arcade.selectedCards.length < 2) return;
+
+  const [first, second] = arcade.selectedCards;
+  if (arcade.cards[first].pair === arcade.cards[second].pair) {
+    arcade.cards[first].matched = true;
+    arcade.cards[second].matched = true;
+    arcade.selectedCards = [];
+    arcade.score += 20;
+    saveArcadeBest();
+    if (arcade.cards.every((item) => item.matched)) {
+      document.getElementById('arcade-feedback').textContent = t('memory_complete');
+      renderMemoryBoard();
+      finishArcadeGame('memory_complete');
+      return;
+    }
+    arcade.turnUnlocked = false;
+    updateArcadeQuestion();
+    document.getElementById('arcade-feedback').textContent = t('memory_match');
+    updateArcadeUi();
+    return;
+  }
+
+  arcade.mismatchTime = .85;
+  document.getElementById('arcade-feedback').textContent = t('memory_miss');
+  updateArcadeUi();
+}
+
+function makeBrickWall() {
+  const colors = ['#d541e8', '#9d43f5', '#4f68f2', '#32b5ec', '#83df3a', '#ffd13b', '#ff4565'];
+  const columns = 11;
+  const rows = colors.length;
+  const gap = 4;
+  const width = (ARCADE_WIDTH - 36 - (columns - 1) * gap) / columns;
+  return Array.from({ length: rows * columns }, (_, index) => {
+    const row = Math.floor(index / columns);
+    const column = index % columns;
+    return { x: 18 + column * (width + gap), y: 20 + row * 28, width, height: 24, color: colors[row], active: true };
+  });
 }
 
 function startArcadeGame(gameId) {
   cancelAnimationFrame(arcadeFrame);
   arcade = {
-    id: gameId, score: 0, timeLeft: 45, paused: false, finished: false,
+    id: gameId, score: 0, timeLeft: gameId === 'brickbreaker' ? 90 : 45, paused: false, finished: false,
     question: null, targets: [], animationTime: 0,
     surface: getComputedStyle(document.body).getPropertyValue('--surface-soft').trim()
   };
+  if (gameId === 'tictactoe') {
+    arcade.board = Array(9).fill('');
+    arcade.turnUnlocked = false;
+  } else if (gameId === 'memory') {
+    arcade.cards = makeMemoryDeck();
+    arcade.selectedCards = [];
+    arcade.turnUnlocked = false;
+    arcade.mismatchTime = 0;
+  } else if (gameId === 'brickbreaker') {
+    arcade.bricks = makeBrickWall();
+    arcade.paddleX = ARCADE_WIDTH / 2;
+    arcade.balls = [];
+    arcade.ballStuck = true;
+  }
   arcadePreviousTime = 0;
   document.getElementById('arcade-modal').hidden = false;
   document.getElementById('arcade-pause').disabled = false;
   document.getElementById('arcade-feedback').textContent = '';
   updateArcadeLabels();
   updateArcadeQuestion();
+  if (gameId === 'tictactoe') document.getElementById('arcade-feedback').textContent = t('ttt_solve_first');
+  if (gameId === 'memory') document.getElementById('arcade-feedback').textContent = t('memory_solve_first');
+  if (gameId === 'brickbreaker') document.getElementById('arcade-feedback').textContent = t('brick_solve_launch');
   updateArcadeUi();
   renderArcadeScene();
   document.querySelector('.arcade-dialog').focus();
   arcadeFrame = requestAnimationFrame(tickArcadeGame);
+}
+
+function launchBrickBalls() {
+  const y = ARCADE_HEIGHT - 45;
+  arcade.balls = [
+    { x: arcade.paddleX - 18, y, vx: -85, vy: -235 },
+    { x: arcade.paddleX, y, vx: 0, vy: -255 },
+    { x: arcade.paddleX + 18, y, vx: 85, vy: -235 }
+  ];
+  arcade.ballStuck = false;
+}
+
+function stepBrickBreaker(delta) {
+  if (arcade.ballStuck) return;
+  const radius = 7;
+  const paddleTop = ARCADE_HEIGHT - 34;
+  const paddleHalfWidth = 58;
+  arcade.balls.forEach((ball) => {
+    ball.x += ball.vx * delta;
+    ball.y += ball.vy * delta;
+    if (ball.x < radius || ball.x > ARCADE_WIDTH - radius) {
+      ball.x = Math.max(radius, Math.min(ARCADE_WIDTH - radius, ball.x));
+      ball.vx *= -1;
+    }
+    if (ball.y < radius) {
+      ball.y = radius;
+      ball.vy *= -1;
+    }
+    if (ball.vy > 0 && ball.y + radius >= paddleTop && ball.y - radius <= paddleTop + 12 &&
+        Math.abs(ball.x - arcade.paddleX) <= paddleHalfWidth) {
+      ball.y = paddleTop - radius;
+      ball.vy = -Math.abs(ball.vy);
+      ball.vx += ((ball.x - arcade.paddleX) / paddleHalfWidth) * 90;
+    }
+    for (const brick of arcade.bricks) {
+      if (!brick.active) continue;
+      if (ball.x + radius < brick.x || ball.x - radius > brick.x + brick.width ||
+          ball.y + radius < brick.y || ball.y - radius > brick.y + brick.height) continue;
+      brick.active = false;
+      ball.vy *= -1;
+      arcade.score += 5;
+      saveArcadeBest();
+      updateArcadeUi();
+      break;
+    }
+  });
+  arcade.balls = arcade.balls.filter((ball) => ball.y < ARCADE_HEIGHT + radius);
+  if (!arcade.bricks.some((brick) => brick.active)) {
+    document.getElementById('arcade-feedback').textContent = t('brick_win');
+    finishArcadeGame('brick_win');
+    return;
+  }
+  if (!arcade.balls.length) {
+    arcade.ballStuck = true;
+    updateArcadeQuestion();
+    document.getElementById('arcade-feedback').textContent = t('brick_solve_launch');
+    updateArcadeUi();
+  }
 }
 
 function tickArcadeGame(timestamp) {
@@ -884,27 +1229,42 @@ function tickArcadeGame(timestamp) {
   if (!arcade.paused && !arcade.finished) {
     arcade.timeLeft = Math.max(0, arcade.timeLeft - delta);
     arcade.animationTime += delta;
-    arcade.targets.forEach((target) => {
-      if (arcade.id === 'balloon') {
-        target.y -= target.speed * delta;
-        if (target.y < -42) target.y = ARCADE_HEIGHT + 35;
-      } else if (arcade.id === 'fish') {
-        target.x += target.speed * delta;
-        if (target.x < 54 || target.x > ARCADE_WIDTH - 54) {
-          target.speed *= -1;
-          target.x = Math.max(54, Math.min(ARCADE_WIDTH - 54, target.x));
-        }
-        target.y = target.baseY + Math.sin(arcade.animationTime * 2.4 + target.answer) * 18;
-      } else if (arcade.id === 'tennis') {
-        target.y = target.baseY + Math.sin(arcade.animationTime * 3 + target.answer) * 9;
-      } else {
-        target.x += target.speed * delta;
-        if (target.x < 45 || target.x > ARCADE_WIDTH - 45) {
-          target.speed *= -1;
-          target.x = Math.max(45, Math.min(ARCADE_WIDTH - 45, target.x));
+    if (arcade.id === 'brickbreaker') {
+      stepBrickBreaker(delta);
+    } else if (arcade.id === 'memory') {
+      if (arcade.mismatchTime > 0) {
+        arcade.mismatchTime = Math.max(0, arcade.mismatchTime - delta);
+        if (arcade.mismatchTime === 0) {
+          arcade.selectedCards = [];
+          arcade.turnUnlocked = false;
+          updateArcadeQuestion();
+          document.getElementById('arcade-feedback').textContent = t('memory_solve_first');
+          updateArcadeUi();
         }
       }
-    });
+    } else {
+      arcade.targets.forEach((target) => {
+        if (arcade.id === 'balloon') {
+          target.y -= target.speed * delta;
+          if (target.y < -42) target.y = ARCADE_HEIGHT + 35;
+        } else if (arcade.id === 'fish') {
+          target.x += target.speed * delta;
+          if (target.x < 54 || target.x > ARCADE_WIDTH - 54) {
+            target.speed *= -1;
+            target.x = Math.max(54, Math.min(ARCADE_WIDTH - 54, target.x));
+          }
+          target.y = target.baseY + Math.sin(arcade.animationTime * 2.4 + target.answer) * 18;
+        } else if (arcade.id === 'tennis') {
+          target.y = target.baseY + Math.sin(arcade.animationTime * 3 + target.answer) * 9;
+        } else {
+          target.x += target.speed * delta;
+          if (target.x < 45 || target.x > ARCADE_WIDTH - 45) {
+            target.speed *= -1;
+            target.x = Math.max(45, Math.min(ARCADE_WIDTH - 45, target.x));
+          }
+        }
+      });
+    }
     if (arcade.timeLeft <= 0) finishArcadeGame();
   }
   renderArcadeScene();
@@ -1068,8 +1428,62 @@ function drawArcadeTennis(context) {
   });
 }
 
+function drawArcadeBrickBreaker(context) {
+  context.fillStyle = '#172746';
+  context.fillRect(0, 0, ARCADE_WIDTH, ARCADE_HEIGHT);
+  context.fillStyle = 'rgba(255,255,255,.04)';
+  for (let x = 20; x < ARCADE_WIDTH; x += 40) context.fillRect(x, 0, 1, ARCADE_HEIGHT);
+  for (let y = 12; y < ARCADE_HEIGHT; y += 40) context.fillRect(0, y, ARCADE_WIDTH, 1);
+  arcade.bricks.forEach((brick) => {
+    if (!brick.active) return;
+    context.fillStyle = brick.color;
+    context.shadowColor = brick.color;
+    context.shadowBlur = 7;
+    context.fillRect(brick.x, brick.y, brick.width, brick.height);
+    context.shadowBlur = 0;
+  });
+  const paddleWidth = 116;
+  const paddleX = Math.max(paddleWidth / 2 + 5, Math.min(ARCADE_WIDTH - paddleWidth / 2 - 5, arcade.paddleX));
+  const paddleY = ARCADE_HEIGHT - 34;
+  context.fillStyle = '#fafff0';
+  context.shadowColor = '#c9b8ff';
+  context.shadowBlur = 12;
+  context.beginPath();
+  context.moveTo(paddleX - paddleWidth / 2 + 8, paddleY);
+  context.lineTo(paddleX + paddleWidth / 2 - 8, paddleY);
+  context.arcTo(paddleX + paddleWidth / 2, paddleY, paddleX + paddleWidth / 2, paddleY + 8, 8);
+  context.lineTo(paddleX + paddleWidth / 2, paddleY + 6);
+  context.arcTo(paddleX + paddleWidth / 2, paddleY + 14, paddleX + paddleWidth / 2 - 8, paddleY + 14, 8);
+  context.lineTo(paddleX - paddleWidth / 2 + 8, paddleY + 14);
+  context.arcTo(paddleX - paddleWidth / 2, paddleY + 14, paddleX - paddleWidth / 2, paddleY + 6, 8);
+  context.lineTo(paddleX - paddleWidth / 2, paddleY + 8);
+  context.arcTo(paddleX - paddleWidth / 2, paddleY, paddleX - paddleWidth / 2 + 8, paddleY, 8);
+  context.closePath();
+  context.fill();
+  context.shadowBlur = 0;
+
+  const balls = arcade.balls.length ? arcade.balls : [{ x: paddleX, y: paddleY - 9 }];
+  balls.forEach((ball) => {
+    context.fillStyle = 'rgba(202,176,255,.36)';
+    context.beginPath();
+    context.moveTo(ball.x, ball.y);
+    context.lineTo(ball.x - ball.vx * .07, ball.y - ball.vy * .07);
+    context.lineTo(ball.x - ball.vx * .07 - 9, ball.y - ball.vy * .07 + 8);
+    context.closePath();
+    context.fill();
+    context.fillStyle = '#fff';
+    context.shadowColor = '#c38cff';
+    context.shadowBlur = 14;
+    context.beginPath();
+    context.arc(ball.x, ball.y, 8, 0, Math.PI * 2);
+    context.fill();
+    context.shadowBlur = 0;
+  });
+}
+
 function renderArcadeScene() {
   if (!arcade) return;
+  if (arcade.id === 'tictactoe' || arcade.id === 'memory') return;
   const canvas = document.getElementById('arcade-canvas');
   const context = canvas.getContext('2d');
   if (!context) {
@@ -1081,6 +1495,10 @@ function renderArcadeScene() {
   context.fillRect(0, 0, ARCADE_WIDTH, ARCADE_HEIGHT);
   if (arcade.id === 'tennis') {
     drawArcadeTennis(context);
+    return;
+  }
+  if (arcade.id === 'brickbreaker') {
+    drawArcadeBrickBreaker(context);
     return;
   }
   if (arcade.id === 'fish') {
@@ -1132,13 +1550,31 @@ function updateArcadeUi() {
   document.getElementById('arcade-best').textContent = state.gameBest[arcade.id] || 0;
   document.getElementById('arcade-pause').textContent = t(arcade.paused ? 'arcade_resume' : 'arcade_pause');
   document.getElementById('arcade-pause').disabled = arcade.finished;
+  const answerLocked = arcade.paused || arcade.finished ||
+    (arcade.id === 'tictactoe' && arcade.turnUnlocked) ||
+    (arcade.id === 'memory' && (arcade.turnUnlocked || arcade.mismatchTime > 0)) ||
+    (arcade.id === 'brickbreaker' && !arcade.ballStuck);
   document.querySelectorAll('#arcade-answers button').forEach((button) => {
-    button.disabled = arcade.paused || arcade.finished;
+    button.disabled = answerLocked;
   });
+  if (arcade.id === 'tictactoe') {
+    document.querySelectorAll('#arcade-tic-board [data-ttt-cell]').forEach((button) => {
+      const index = Number(button.dataset.tttCell);
+      button.disabled = arcade.paused || arcade.finished || !arcade.turnUnlocked || Boolean(arcade.board[index]);
+    });
+  }
+  if (arcade.id === 'memory') {
+    document.querySelectorAll('#arcade-memory-board [data-memory-card]').forEach((button) => {
+      const card = arcade.cards[Number(button.dataset.memoryCard)];
+      button.disabled = arcade.paused || arcade.finished || !arcade.turnUnlocked ||
+        arcade.selectedCards.length >= 2 || card.matched;
+    });
+  }
   document.getElementById('arcade-hint').disabled = arcade.finished;
   const overlay = document.getElementById('arcade-overlay');
   overlay.hidden = !arcade.paused && !arcade.finished;
-  document.getElementById('arcade-overlay-title').textContent = t(arcade.finished ? 'arcade_game_over' : 'arcade_paused');
+  document.getElementById('arcade-overlay-title').textContent = t(arcade.finished
+    ? arcade.finishTitleKey || 'arcade_game_over' : 'arcade_paused');
   document.getElementById('arcade-overlay-message').textContent = arcade.finished
     ? formatMessage('arcade_final_score', { score: arcade.score }) : '';
 }
@@ -1153,9 +1589,38 @@ function saveArcadeBest() {
 
 function handleArcadeChoice(answer) {
   if (!arcade || arcade.paused || arcade.finished) return;
+  if ((arcade.id === 'tictactoe' && arcade.turnUnlocked) ||
+      (arcade.id === 'memory' && arcade.turnUnlocked) ||
+      (arcade.id === 'brickbreaker' && !arcade.ballStuck)) return;
   const feedback = document.getElementById('arcade-feedback');
   if (Number(answer) !== arcade.question.answer) {
     feedback.textContent = t('arcade_wrong');
+    return;
+  }
+  if (arcade.id === 'tictactoe') {
+    arcade.score += 5;
+    arcade.turnUnlocked = true;
+    renderTicTacToeBoard();
+    feedback.textContent = t('ttt_pick_square');
+    saveArcadeBest();
+    updateArcadeUi();
+    return;
+  }
+  if (arcade.id === 'memory') {
+    arcade.score += 5;
+    arcade.turnUnlocked = true;
+    renderMemoryBoard();
+    feedback.textContent = t('memory_pick_cards');
+    saveArcadeBest();
+    updateArcadeUi();
+    return;
+  }
+  if (arcade.id === 'brickbreaker') {
+    arcade.score += 10;
+    launchBrickBalls();
+    feedback.textContent = t('brick_launched');
+    saveArcadeBest();
+    updateArcadeUi();
     return;
   }
   arcade.score += 10;
@@ -1165,9 +1630,10 @@ function handleArcadeChoice(answer) {
   updateArcadeUi();
 }
 
-function finishArcadeGame() {
+function finishArcadeGame(titleKey = 'arcade_game_over') {
   if (!arcade || arcade.finished) return;
   arcade.finished = true;
+  arcade.finishTitleKey = titleKey;
   saveArcadeBest();
   updateArcadeUi();
 }
@@ -1792,7 +2258,7 @@ document.getElementById('games-grid').addEventListener('click', (event) => {
     openTetrisGame();
     return;
   }
-  if (gameId === 'balloon' || gameId === 'duck' || gameId === 'tennis' || gameId === 'fish') {
+  if (['balloon', 'duck', 'tennis', 'fish', 'tictactoe', 'memory', 'brickbreaker'].includes(gameId)) {
     startArcadeGame(gameId);
     return;
   }
@@ -1853,18 +2319,36 @@ document.getElementById('arcade-answers').addEventListener('click', (event) => {
   const button = event.target.closest('[data-arcade-answer]');
   if (button) handleArcadeChoice(button.dataset.arcadeAnswer);
 });
+document.getElementById('arcade-tic-board').addEventListener('click', (event) => {
+  const button = event.target.closest('[data-ttt-cell]');
+  if (button) handleTicTacToeMove(Number(button.dataset.tttCell));
+});
+document.getElementById('arcade-memory-board').addEventListener('click', (event) => {
+  const button = event.target.closest('[data-memory-card]');
+  if (button) handleMemoryCard(Number(button.dataset.memoryCard));
+});
 document.getElementById('arcade-canvas').addEventListener('pointermove', (event) => {
-  if (!arcade || arcade.id !== 'tennis' || arcade.paused || arcade.finished) return;
+  if (!arcade || arcade.paused || arcade.finished) return;
   const bounds = event.currentTarget.getBoundingClientRect();
-  arcade.paddleY = Math.max(78, Math.min(322, (event.clientY - bounds.top) * ARCADE_HEIGHT / bounds.height));
+  if (arcade.id === 'tennis') {
+    arcade.paddleY = Math.max(78, Math.min(322, (event.clientY - bounds.top) * ARCADE_HEIGHT / bounds.height));
+  } else if (arcade.id === 'brickbreaker') {
+    arcade.paddleX = Math.max(62, Math.min(ARCADE_WIDTH - 62, (event.clientX - bounds.left) * ARCADE_WIDTH / bounds.width));
+  }
 });
 document.getElementById('arcade-canvas').addEventListener('pointerdown', (event) => {
   if (!arcade || arcade.paused || arcade.finished) return;
-  event.preventDefault();
   const canvas = event.currentTarget;
   const bounds = canvas.getBoundingClientRect();
   const x = (event.clientX - bounds.left) * ARCADE_WIDTH / bounds.width;
   const y = (event.clientY - bounds.top) * ARCADE_HEIGHT / bounds.height;
+  if (arcade.id === 'brickbreaker') {
+    event.preventDefault();
+    arcade.paddleX = Math.max(62, Math.min(ARCADE_WIDTH - 62, x));
+    renderArcadeScene();
+    return;
+  }
+  event.preventDefault();
   const hit = arcade.targets.find((target) => {
     if (arcade.id === 'balloon') return Math.abs(x - target.x) < 29 && Math.abs(y - target.y) < 39;
     const targetY = arcade.id === 'duck' ? target.baseY : target.y;
@@ -1903,6 +2387,13 @@ document.addEventListener('keydown', (event) => {
     }
     if (event.key.toLowerCase() === 'p') {
       document.getElementById('arcade-pause').click();
+      return;
+    }
+    if (arcade?.id === 'brickbreaker' && (event.key === 'ArrowLeft' || event.key === 'ArrowRight')) {
+      event.preventDefault();
+      arcade.paddleX = Math.max(62, Math.min(ARCADE_WIDTH - 62,
+        arcade.paddleX + (event.key === 'ArrowLeft' ? -32 : 32)));
+      renderArcadeScene();
       return;
     }
     if (/^[1-4]$/.test(event.key)) {

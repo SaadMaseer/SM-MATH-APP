@@ -244,6 +244,8 @@
       </header>
       <div class="arcade-stage-shell">
         <canvas id="arcade-canvas" width="640" height="400" data-i18n-aria-label="arcade_canvas_balloon" aria-label="Tap the balloon with the correct answer."></canvas>
+        <div class="arcade-tic-board" id="arcade-tic-board" role="group" hidden></div>
+        <div class="arcade-memory-board" id="arcade-memory-board" role="group" hidden></div>
         <div class="arcade-overlay" id="arcade-overlay" hidden><b id="arcade-overlay-title"></b><span id="arcade-overlay-message"></span></div>
       </div>
       <section class="arcade-question-panel" aria-labelledby="arcade-question">
@@ -257,7 +259,7 @@
         <div><button class="button button-outline" id="arcade-pause" data-i18n="arcade_pause">Pause</button><button class="button button-outline" id="arcade-restart" data-i18n="arcade_restart">Restart</button></div>
       </div>
       <p class="arcade-instructions" id="arcade-instructions"></p>
-      <p class="arcade-controls-help" data-i18n="arcade_controls_help">Tap a target or choose an answer below. Press 1–4 to answer, P to pause.</p>
+      <p class="arcade-controls-help" id="arcade-controls-help" data-i18n="arcade_controls_help">Tap a target or choose an answer below. Press 1–4 to answer, P to pause.</p>
     </section>
   </div>
   <div class="modal-backdrop tool-backdrop" id="fraction-modal" hidden>

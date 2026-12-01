@@ -1,6 +1,6 @@
 # SM-MATH
 
-SM-MATH is a responsive math-learning app with practice tools, saved progress, and interactive games. The app now starts from a React/Vite entry point and can be served as static files, which is a suitable foundation for a later Android WebView/Capacitor package.
+SM-MATH is a responsive math-learning app with practice tools, saved progress, and interactive games, including math-based Tic-Tac-Toe, picture memory, and Brick Breaker. The app now starts from a React/Vite entry point and can be served as static files, which is a suitable foundation for a later Android WebView/Capacitor package.
 
 ## Run locally
 
